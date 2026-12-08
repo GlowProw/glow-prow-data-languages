@@ -275,5 +275,141 @@
     },
     "shatteredSeas": {
         "description": "So, Captain, are you ready to brave the Shattered Seas?"
+    },
+    "trialsOfTheAbyss": {
+        "description": "",
+        "data": {
+            "timeLimitedEvent": {
+                "name": "TIME-LIMITED EVENT",
+                "description": []
+            },
+            "azureSolstice": {
+                "name": "AZURE SOLSTICE",
+                "description": [
+                    "Defeat the Azure Fleet for unique rewards"
+                ]
+            },
+            "eliteWarship": {
+                "name": "ELITE WARSHIP",
+                "description": []
+            },
+            "abyssalDefiler": {
+                "name": "ABYSSAL DEFILER",
+                "description": [
+                    "NEW ELITE WARSHIP"
+                ]
+            },
+            "theMizerja": {
+                "name": "THE MIZERJA",
+                "description": [
+                    "ELITE WARSHIP"
+                ]
+            },
+            "abyssalEnvoy": {
+                "name": "ABYSSAL ENVOY",
+                "description": [
+                    "ELITE WARSHIP"
+                ]
+            },
+            "theSoleilRoyal": {
+                "name": "THE SOLEIL ROYAL",
+                "description": [
+                    "ELITE WARSHIP"
+                ]
+            },
+            "theOpwelling": {
+                "name": "THE OPWELLING",
+                "description": [
+                    "ELITE WARSHIP"
+                ]
+            },
+            "commanderZhang": {
+                "name": "COMMANDER ZHANG",
+                "description": [
+                    "ELITE WARSHIP"
+                ]
+            },
+            "seasonalEvent": {
+                "name": "SEASONAL EVENT",
+                "description": []
+            },
+            "factionWar": {
+                "name": "FACTION WAR",
+                "description": [
+                    "FINAL CALL"
+                ]
+            },
+            "skySerpent": {
+                "name": "SKY SERPENT",
+                "description": []
+            },
+            "elderShadowbeast": {
+                "name": "ELDER SHADOWBEAST",
+                "description": [
+                    "SKY SERPENT"
+                ]
+            },
+            "specialEvent": {
+                "name": "SPECIAL EVENT",
+                "description": []
+            },
+            "abyssalEssenceBoost": {
+                "name": "ABYSSAL ESSENCE BOOST",
+                "description": [
+                    "SPECIAL WEEKEND EVENT",
+                    "SPECIAL EVENT"
+                ]
+            },
+            "infamyBoost": {
+                "name": "INFAMY BOOST",
+                "description": [
+                    "SPECIAL EVENT"
+                ]
+            },
+            "azureBoost": {
+                "name": "AZURE BOOST",
+                "description": [
+                    "SPECIAL EVENT"
+                ]
+            },
+            "gildmarksBoost": {
+                "name": "GILDMARKS BOOST",
+                "description": [
+                    "SPECIAL EVENT"
+                ]
+            },
+            "smugglerBoost": {
+                "name": "SMUGGLER BOOST",
+                "description": [
+                    "SPECIAL EVENT"
+                ]
+            },
+            "seasonalBoss": {
+                "name": "SEASONAL BOSS",
+                "description": []
+            },
+            "vikramRajan": {
+                "name": "VIKRAM RAJAN",
+                "description": [
+                    "SEASONAL BOSS"
+                ]
+            },
+            "philippeLaPeste": {
+                "name": "PHILIPPE LA PESTE",
+                "description": [
+                    "SEASONAL BOSS"
+                ]
+            },
+            "seaMonster": {
+                "name": "SEA MONSTER",
+                "description": []
+            },
+            "zamaharibu": {
+                "name": "ZAMAHARIBU",
+                "description": [
+                    "SEA MONSTER"
+                ]
+            }
+        }
     }
 }
