@@ -1,101 +1,4 @@
 {
-  "crimsonWaters": {
-    "description": "The crimson tide rises, and with it, the most ruthless pirates, fearsome sea monsters, and legendary warships the Indian Ocean has ever seen. Battle through the Darktide, face formidable Seasonal Bosses, and claim your glory on these blood-soaked waters.",
-    "data": {
-      "darktideLullaby": {
-        "name": "暗潮搖籃曲",
-        "description": "限時活動\n擊敗暗潮漂泊者，獲取獎勵"
-      },
-      "factionWar": {
-        "name": "勢力戰爭",
-        "description": "勢力戰爭"
-      },
-      "commanderZhang": {
-        "name": "張指揮官",
-        "description": "菁英戰艦"
-      },
-      "philippeLaPeste": {
-        "name": "「瘟疫」菲利普",
-        "description": "賽季首領"
-      },
-      "theSoleilRoyal": {
-        "name": "皇陽號",
-        "description": "菁英戰艦"
-      },
-      "infamyBoost": {
-        "name": "惡名加成",
-        "description": "週末活動"
-      },
-      "vikramRajan": {
-        "name": "維克拉姆．拉詹",
-        "description": "賽季首領"
-      },
-      "jonasVanderkill": {
-        "name": "「狂殺」約拿",
-        "description": "菁英戰艦"
-      },
-      "darktideBoost": {
-        "name": "暗潮加成",
-        "description": "特別週末活動"
-      },
-      "theKraken": {
-        "name": "克拉肯",
-        "description": "海怪"
-      },
-      "elderShadowbeast": {
-        "name": "上古暗影怪獸",
-        "description": "空之巨蛇"
-      },
-      "gloryAdornedResynced": {
-        "name": "榮耀裝飾：同步重置",
-        "description": "限時活動"
-      },
-      "abyssalEnvoy": {
-        "name": "深淵使者",
-        "description": "新菁英戰艦"
-      },
-      "piecesOfEightBoost": {
-        "name": "八里亞爾銀圓加成",
-        "description": "特殊事件"
-      },
-      "gildmarksBoost": {
-        "name": "鑲金印記加成",
-        "description": "特殊事件"
-      },
-      "smugglerBoost": {
-        "name": "走私者點數加成",
-        "description": "特殊事件"
-      },
-      "theRovingLost": {
-        "name": "The Roving Lost",
-        "description": "限時活動\n擊敗散播恐懼的幽靈船"
-      },
-      "zamaharibu": {
-        "name": "滅世龍",
-        "description": "海怪"
-      },
-      "rovingLostBoost": {
-        "name": "Roving Lost Boost",
-        "description": "特殊事件"
-      },
-      "theOpwelling": {
-        "name": "歐普威林號",
-        "description": "菁英戰艦"
-      },
-      "helmBoost": {
-        "name": "「掌舵者」加成",
-        "description": "特殊事件"
-      },
-      "abyssalEssenceBoost": {
-        "name": "深淵精華增益",
-        "description": "特殊事件"
-      },
-      "silverBoost": {
-        "name": "銀幣加成",
-        "description": "特殊事件"
-      }
-    }
-  },
   "oathsOfWar": {
     "description": "As tensions rise in the Indian Ocean, hostile factions engage in fierce conflicts to compete for dominance. Empires defend their positions with impregnable fortresses and deploy powerful capital ships, aiming to crush all opposition and ultimately seize hegemony.",
     "data": {
@@ -275,6 +178,103 @@
   },
   "shatteredSeas": {
     "description": "So, Captain, are you ready to brave the Shattered Seas?"
+  },
+  "crimsonWaters": {
+    "description": "The crimson tide rises, and with it, the most ruthless pirates, fearsome sea monsters, and legendary warships the Indian Ocean has ever seen. Battle through the Darktide, face formidable Seasonal Bosses, and claim your glory on these blood-soaked waters.",
+    "data": {
+      "darktideLullaby": {
+        "name": "暗潮搖籃曲",
+        "description": "限時活動\n擊敗暗潮漂泊者，獲取獎勵"
+      },
+      "factionWar": {
+        "name": "勢力戰爭",
+        "description": "勢力戰爭"
+      },
+      "commanderZhang": {
+        "name": "張指揮官",
+        "description": "菁英戰艦"
+      },
+      "philippeLaPeste": {
+        "name": "「瘟疫」菲利普",
+        "description": "賽季首領"
+      },
+      "theSoleilRoyal": {
+        "name": "皇陽號",
+        "description": "菁英戰艦"
+      },
+      "infamyBoost": {
+        "name": "惡名加成",
+        "description": "週末活動"
+      },
+      "vikramRajan": {
+        "name": "維克拉姆．拉詹",
+        "description": "賽季首領"
+      },
+      "jonasVanderkill": {
+        "name": "「狂殺」約拿",
+        "description": "菁英戰艦"
+      },
+      "darktideBoost": {
+        "name": "暗潮加成",
+        "description": "特別週末活動"
+      },
+      "theKraken": {
+        "name": "克拉肯",
+        "description": "海怪"
+      },
+      "elderShadowbeast": {
+        "name": "上古暗影怪獸",
+        "description": "空之巨蛇"
+      },
+      "gloryAdornedResynced": {
+        "name": "榮耀裝飾：同步重置",
+        "description": "限時活動"
+      },
+      "abyssalEnvoy": {
+        "name": "深淵使者",
+        "description": "新菁英戰艦"
+      },
+      "piecesOfEightBoost": {
+        "name": "八里亞爾銀圓加成",
+        "description": "特殊事件"
+      },
+      "gildmarksBoost": {
+        "name": "鑲金印記加成",
+        "description": "特殊事件"
+      },
+      "smugglerBoost": {
+        "name": "走私者點數加成",
+        "description": "特殊事件"
+      },
+      "theRovingLost": {
+        "name": "The Roving Lost",
+        "description": "限時活動\n擊敗散播恐懼的幽靈船"
+      },
+      "zamaharibu": {
+        "name": "滅世龍",
+        "description": "海怪"
+      },
+      "rovingLostBoost": {
+        "name": "Roving Lost Boost",
+        "description": "特殊事件"
+      },
+      "theOpwelling": {
+        "name": "歐普威林號",
+        "description": "菁英戰艦"
+      },
+      "helmBoost": {
+        "name": "「掌舵者」加成",
+        "description": "特殊事件"
+      },
+      "abyssalEssenceBoost": {
+        "name": "深淵精華增益",
+        "description": "特殊事件"
+      },
+      "silverBoost": {
+        "name": "銀幣加成",
+        "description": "特殊事件"
+      }
+    }
   },
   "trialsOfTheAbyss": {
     "description": "",

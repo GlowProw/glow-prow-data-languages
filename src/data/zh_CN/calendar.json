@@ -1,101 +1,4 @@
 {
-  "crimsonWaters": {
-    "description": "猩红浪潮汹涌而来，随之而来的是印度洋有史以来最凶残的海盗、最可怖的海怪和最传奇的战舰。穿越暗潮，迎战强大的赛季首领，在血染的海域中赢得你的荣耀。",
-    "data": {
-      "darktideLullaby": {
-        "name": "暗潮安魂曲",
-        "description": "限时活动\n击败暗潮漂泊者，获取奖励"
-      },
-      "factionWar": {
-        "name": "阵营战争",
-        "description": "阵营战争"
-      },
-      "commanderZhang": {
-        "name": "张提督",
-        "description": "精英战船"
-      },
-      "philippeLaPeste": {
-        "name": "菲力浦·拉佩斯特",
-        "description": "赛季首领"
-      },
-      "theSoleilRoyal": {
-        "name": "皇家烈阳号",
-        "description": "精英战船"
-      },
-      "infamyBoost": {
-        "name": "恶名加成",
-        "description": "周末活动"
-      },
-      "vikramRajan": {
-        "name": "维克莱姆·拉詹",
-        "description": "赛季首领"
-      },
-      "jonasVanderkill": {
-        "name": "乔纳斯·范德基尔",
-        "description": "精英战船"
-      },
-      "darktideBoost": {
-        "name": "暗潮加成",
-        "description": "特别周末活动"
-      },
-      "theKraken": {
-        "name": "克拉肯",
-        "description": "海怪"
-      },
-      "elderShadowbeast": {
-        "name": "上古影龙",
-        "description": "空之巨蛇"
-      },
-      "gloryAdornedResynced": {
-        "name": "荣耀加身：记忆重置",
-        "description": "限时活动"
-      },
-      "abyssalEnvoy": {
-        "name": "深渊使者号",
-        "description": "新精英战船"
-      },
-      "piecesOfEightBoost": {
-        "name": "海舵社币加成",
-        "description": "特别周末活动"
-      },
-      "gildmarksBoost": {
-        "name": "镀金马克加成",
-        "description": "特别活动"
-      },
-      "smugglerBoost": {
-        "name": "走私贩加成",
-        "description": "特别活动"
-      },
-      "theRovingLost": {
-        "name": "彷徨游魂",
-        "description": "限时活动\n击败散播恐惧的幽灵船"
-      },
-      "zamaharibu": {
-        "name": "萨马哈利布",
-        "description": "海怪"
-      },
-      "rovingLostBoost": {
-        "name": "彷徨游魂加成",
-        "description": "特别活动"
-      },
-      "theOpwelling": {
-        "name": "冲动号",
-        "description": "精英战船"
-      },
-      "helmBoost": {
-        "name": "海舵社加成",
-        "description": "特别活动"
-      },
-      "abyssalEssenceBoost": {
-        "name": "深渊精华增益",
-        "description": "特别活动"
-      },
-      "silverBoost": {
-        "name": "银币加成",
-        "description": "特别活动"
-      }
-    }
-  },
   "oathsOfWar": {
     "description": "随着印度洋局势的紧张，敌对派系之间为了争夺主导地位展开了激烈的冲突。各帝国以坚不可摧的堡垒捍卫自己的阵地，并派遣强大的大型战舰，意图粉碎一切敌对势力，最终夺取霸权。",
     "data": {
@@ -276,8 +179,105 @@
   "shatteredSeas": {
     "description": "船长，你准备好勇闯破碎之海了吗？"
   },
+  "crimsonWaters": {
+    "description": "猩红浪潮汹涌而来，随之而来的是印度洋有史以来最凶残的海盗、最可怖的海怪和最传奇的战舰。穿越暗潮，迎战强大的赛季首领，在血染的海域中赢得你的荣耀。",
+    "data": {
+      "darktideLullaby": {
+        "name": "暗潮安魂曲",
+        "description": "限时活动\n击败暗潮漂泊者，获取奖励"
+      },
+      "factionWar": {
+        "name": "阵营战争",
+        "description": "阵营战争"
+      },
+      "commanderZhang": {
+        "name": "张提督",
+        "description": "精英战船"
+      },
+      "philippeLaPeste": {
+        "name": "菲力浦·拉佩斯特",
+        "description": "赛季首领"
+      },
+      "theSoleilRoyal": {
+        "name": "皇家烈阳号",
+        "description": "精英战船"
+      },
+      "infamyBoost": {
+        "name": "恶名加成",
+        "description": "周末活动"
+      },
+      "vikramRajan": {
+        "name": "维克莱姆·拉詹",
+        "description": "赛季首领"
+      },
+      "jonasVanderkill": {
+        "name": "乔纳斯·范德基尔",
+        "description": "精英战船"
+      },
+      "darktideBoost": {
+        "name": "暗潮加成",
+        "description": "特别周末活动"
+      },
+      "theKraken": {
+        "name": "克拉肯",
+        "description": "海怪"
+      },
+      "elderShadowbeast": {
+        "name": "上古影龙",
+        "description": "空之巨蛇"
+      },
+      "gloryAdornedResynced": {
+        "name": "荣耀加身：记忆重置",
+        "description": "限时活动"
+      },
+      "abyssalEnvoy": {
+        "name": "深渊使者号",
+        "description": "新精英战船"
+      },
+      "piecesOfEightBoost": {
+        "name": "海舵社币加成",
+        "description": "特别周末活动"
+      },
+      "gildmarksBoost": {
+        "name": "镀金马克加成",
+        "description": "特别活动"
+      },
+      "smugglerBoost": {
+        "name": "走私贩加成",
+        "description": "特别活动"
+      },
+      "theRovingLost": {
+        "name": "彷徨游魂",
+        "description": "限时活动\n击败散播恐惧的幽灵船"
+      },
+      "zamaharibu": {
+        "name": "萨马哈利布",
+        "description": "海怪"
+      },
+      "rovingLostBoost": {
+        "name": "彷徨游魂加成",
+        "description": "特别活动"
+      },
+      "theOpwelling": {
+        "name": "冲动号",
+        "description": "精英战船"
+      },
+      "helmBoost": {
+        "name": "海舵社加成",
+        "description": "特别活动"
+      },
+      "abyssalEssenceBoost": {
+        "name": "深渊精华增益",
+        "description": "特别活动"
+      },
+      "silverBoost": {
+        "name": "银币加成",
+        "description": "特别活动"
+      }
+    }
+  },
   "trialsOfTheAbyss": {
-    "description": "",
+    "description": "弗里曼为他那批危险的宝藏留下了不止一条线索。在\"深渊试炼\"中，雅妮塔·娜拉在遇袭之际，暴露了自己深藏多年的秘密，也让卢西恩·哈罗盯上了这批宝藏。赶在哈罗称霸你的海域之前，抢先夺得弗里曼留下的遗产。",
     "data": {
       "timeLimitedEvent": {
         "name": "限时活动",
