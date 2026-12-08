@@ -24515,10 +24515,694 @@
       "general": "「盯緊你的獎賞，船長。」"
     }
   },
+  "winterglass": {
+    "name": "冬霜琉璃",
+    "description": {
+      "general": "令寒意席捲整片海域"
+    }
+  },
+  "deadReveller": {
+    "name": "亡靈狂歡者",
+    "description": {
+      "general": "正是劫掠的好時節"
+    }
+  },
+  "yuletidesGhoul": {
+    "name": "冬至食屍鬼",
+    "description": {
+      "general": "「就算拿槍頂著腦袋也擋不住我的興致。」"
+    }
+  },
+  "festiveFirwood": {
+    "name": "節慶杉木",
+    "description": {
+      "general": "將這片潮汐染成鮮紅"
+    }
+  },
+  "wintersSpark": {
+    "name": "凜冬火花",
+    "description": {
+      "general": "讓凜冽長空因你的榮耀劈啪作響"
+    }
+  },
+  "winterfall": {
+    "name": "冬雪降臨",
+    "description": {
+      "general": "大雪紛飛之時，正是敵人倒下之日"
+    }
+  },
+  "sallowSaint": {
+    "name": "蒼白聖徒",
+    "description": {
+      "general": "聖潔的寶箱裡藏著最深的惡行"
+    }
+  },
+  "windsOSpirits": {
+    "name": "幽魂之風",
+    "description": {
+      "general": "由亡者之魂驅動前行"
+    }
+  },
+  "jollyReaper": {
+    "name": "歡愉收割者",
+    "description": {
+      "general": "「呵呵呵，再來一瓶蘭姆酒。」"
+    }
+  },
+  "hollyHavoc": {
+    "name": "冬青浩劫",
+    "description": {
+      "general": "用烈火與恐懼裝點大廳"
+    }
+  },
+  "frostmaw": {
+    "name": "霜顎",
+    "description": {
+      "general": "以恐懼冰封大海"
+    }
+  },
   "luckyTheYuleKitty": {
     "name": "Lucky the Yule Kitty",
     "description": {
       "general": "我就直說吧，「幸運」是我所知經驗最豐富的耶魯節海狗……呃……海貓。"
+    }
+  },
+  "roisterWrap": {
+    "name": "狂歡披巾",
+    "description": {
+      "general": "「不管是在歇腳還是劫掠，舉杯就對了。」"
+    }
+  },
+  "olGreybeard": {
+    "name": "老灰鬍子",
+    "description": {
+      "general": "「我這把年紀早該懂事了，但我壓根不在乎。」"
+    }
+  },
+  "coalEye": {
+    "name": "炭煤之眼",
+    "description": {
+      "general": "「我一隻眼看到的，比多數人兩隻眼還多。」"
+    }
+  },
+  "furredFury": {
+    "name": "毛絨怒火",
+    "description": {
+      "general": "外表溫暖，內心狂怒。"
+    }
+  },
+  "frostguard": {
+    "name": "霜衛",
+    "description": {
+      "general": "獻給不只派發禮物的雙手"
+    }
+  },
+  "theGiftWrap": {
+    "name": "禮盒包裝",
+    "description": {
+      "general": "「夥計，每份善意背後都繫著條件。」"
+    }
+  },
+  "snowdustedStripes": {
+    "name": "雪塵條紋",
+    "description": {
+      "general": "最適合殺戮的色彩"
+    }
+  },
+  "icecrackers": {
+    "name": "碎冰者",
+    "description": {
+      "general": "「敲碎冰塊和頭骨，同樣令人愉悅。」"
+    }
+  },
+  "naughtyAndNice": {
+    "name": "頑劣與乖巧",
+    "description": {
+      "general": "「惹惱我，你就會祈禱嚴寒趕緊帶走你。」"
+    }
+  },
+  "goldwyrm": {
+    "name": "黃金巨龍",
+    "description": {
+      "general": "「黃金、石頭、骸骨——在重壓下全都會粉碎。」"
+    }
+  },
+  "gravesilk": {
+    "name": "墓葬絲綢",
+    "description": {
+      "general": "海風低語著你的赫赫威名"
+    }
+  },
+  "bloodyStrings": {
+    "name": "血染琴弦",
+    "description": {
+      "general": "「水手，我能像拉提琴一樣把你玩弄於股掌。」"
+    }
+  },
+  "deathsQuartet": {
+    "name": "死亡四重奏",
+    "description": {
+      "general": "「這是你聽到的最後一首曲子，好好品味吧。」"
+    }
+  },
+  "dirgeoak": {
+    "name": "輓歌橡木",
+    "description": {
+      "general": "每一塊吱呀作響的船板都在宣告敵人的末日"
+    }
+  },
+  "cryptsong": {
+    "name": "地穴輓歌",
+    "description": {
+      "general": "「船長，要來一首送你入眠的安魂曲嗎？」"
+    }
+  },
+  "hallowedRuin": {
+    "name": "聖潔廢墟",
+    "description": {
+      "general": "無人能逃脫你的審判"
+    }
+  },
+  "voidpiercer": {
+    "name": "穿虛者",
+    "description": {
+      "general": "從最幽暗的深淵發起突襲"
+    }
+  },
+  "sermonOfTheDamned": {
+    "name": "亡靈佈道",
+    "description": {
+      "general": "每一發砲擊都築起一座水下墳墓"
+    }
+  },
+  "flamebound": {
+    "name": "烈焰纏身",
+    "description": {
+      "general": "在戰火的熾熱中鍛造而成"
+    }
+  },
+  "timesUp": {
+    "name": "大限已至",
+    "description": {
+      "general": "混亂倒數開始"
+    }
+  },
+  "homeward": {
+    "name": "歸航",
+    "description": {
+      "general": "永不迷失你的航向"
+    }
+  },
+  "northfinder": {
+    "name": "尋北者",
+    "description": {
+      "general": "「把目光鎖定在財富上，夥計。」"
+    }
+  },
+  "stackedDeck": {
+    "name": "出千牌組",
+    "description": {
+      "general": "「夥計，永遠要打必勝的那手牌。」"
+    }
+  },
+  "ritesOfTheRisen": {
+    "name": "復生儀式",
+    "description": {
+      "general": "凌駕於律法與生死之上"
+    }
+  },
+  "twinReapers": {
+    "name": "雙生收割者",
+    "description": {
+      "general": "一個降下死亡，一個束縛靈魂"
+    }
+  },
+  "mortalCoils": {
+    "name": "凡塵枷鎖",
+    "description": {
+      "general": "「凡人皆有一死，唯有強者存續。」"
+    }
+  },
+  "sunlessShroud": {
+    "name": "無日裹屍布",
+    "description": {
+      "general": "誕生於連死神都畏懼踏足的深淵"
+    }
+  },
+  "onyxsheen": {
+    "name": "黑曜光澤",
+    "description": {
+      "general": "由幽暗海流與更幽暗的秘密打磨而成"
+    }
+  },
+  "fathomsWatch": {
+    "name": "深淵守望",
+    "description": {
+      "general": "沒有什麼能逃過耐心的潮汐……"
+    }
+  },
+  "burningCrown": {
+    "name": "熾焰王冠",
+    "description": {
+      "general": "「這頂王冠可不是我偷的，我只是燒死了上一任主人。」"
+    }
+  },
+  "laceOFlame": {
+    "name": "烈焰蕾絲",
+    "description": {
+      "general": "火焰總會留下它的印記"
+    }
+  },
+  "embergale": {
+    "name": "餘燼狂風",
+    "description": {
+      "general": "你所摧毀的一切化作餘燼，隨風席捲"
+    }
+  },
+  "flamebornSovereign": {
+    "name": "焰生君王",
+    "description": {
+      "general": "以狂怒與烈火的雙重律令統治四海"
+    }
+  },
+  "scorchedAmethyst": {
+    "name": "焦灼紫晶",
+    "description": {
+      "general": "歷經戰火淬鍊與傷痕，堅如鋼鐵。"
+    }
+  },
+  "ashenEyed": {
+    "name": "灰燼之瞳",
+    "description": {
+      "general": "「我凝視烈火太久，早已與火焰融為一體。」"
+    }
+  },
+  "royalPyre": {
+    "name": "皇家火葬堆",
+    "description": {
+      "general": "「我用被我焚毀的君王照亮前路。」"
+    }
+  },
+  "feralReign": {
+    "name": "野性統治",
+    "description": {
+      "general": "「我只追隨狂野的潮汐。」"
+    }
+  },
+  "bonelace": {
+    "name": "白骨蕾絲",
+    "description": {
+      "general": "鋒利得足以割裂最殘酷的海風"
+    }
+  },
+  "savageSplendor": {
+    "name": "野蠻華彩",
+    "description": {
+      "general": "「夥計，像揮舞血旗一樣高舉你的瘋狂吧。」"
+    }
+  },
+  "ravegrain": {
+    "name": "狂紋木質",
+    "description": {
+      "general": "唯有瘋子才敢在這片海域航行……"
+    }
+  },
+  "sunkenHosts": {
+    "name": "沉沒亡軍",
+    "description": {
+      "general": "它們自迷霧之中現身"
+    }
+  },
+  "ghostwash": {
+    "name": "幽靈沖刷",
+    "description": {
+      "general": "海水與鮮血調出絕美的色彩"
+    }
+  },
+  "miasmaWeave": {
+    "name": "瘴氣織紋",
+    "description": {
+      "general": "來自深海的腐臭氣息"
+    }
+  },
+  "wrackwood": {
+    "name": "殘骸浮木",
+    "description": {
+      "general": "從最幽暗的潮汐手中硬生生撬下"
+    }
+  },
+  "cutthroatsCrest": {
+    "name": "割喉者紋章",
+    "description": {
+      "general": "「壞習慣難改，可它們讓日子有趣多了。」"
+    }
+  },
+  "bonescroll": {
+    "name": "骨紋卷軸",
+    "description": {
+      "general": "每一道花紋都是一次劫掠的印記"
+    }
+  },
+  "bloodworn": {
+    "name": "血漬斑駁",
+    "description": {
+      "general": "「只要我一動手，海風都會變成紅色。」"
+    }
+  },
+  "theUnburiedBlade": {
+    "name": "未葬之刃",
+    "description": {
+      "general": "「夥計，沒什麼比頭骨碎裂的脆響更帶勁了，對吧？」"
+    }
+  },
+  "roguesVarnish": {
+    "name": "無賴清漆",
+    "description": {
+      "general": "「每一塊木板都是從比你更好的船上撬下來的。」"
+    }
+  },
+  "maverick": {
+    "name": "獨行客",
+    "description": {
+      "general": "無旗幟，無律法，無敵手。"
+    }
+  },
+  "deadReckoning": {
+    "name": "死亡清算",
+    "description": {
+      "general": "不要海圖，不要星辰，只要嗅得到銀幣的鼻子。"
+    }
+  },
+  "piercingGaze": {
+    "name": "銳利凝視",
+    "description": {
+      "general": "有些戰鬥終會成為你的身分烙印"
+    }
+  },
+  "castOff": {
+    "name": "解纜啟航",
+    "description": {
+      "general": "斬斷一切羈絆，主宰這片潮汐"
+    }
+  },
+  "windsORuin": {
+    "name": "毀滅之風",
+    "description": {
+      "general": "「夥計，最濃的硝煙後往往藏著最耀眼的黃金。」"
+    }
+  },
+  "warpitted": {
+    "name": "戰痕累累",
+    "description": {
+      "general": "傷痕本身就是最好的裝飾"
+    }
+  },
+  "drownedVelvet": {
+    "name": "溺海天鵝絨",
+    "description": {
+      "general": "衣冠楚楚，武裝到牙齒"
+    }
+  },
+  "paleVestment": {
+    "name": "蒼白禮服",
+    "description": {
+      "general": "以優雅之姿處決敵人"
+    }
+  },
+  "mortisBrim": {
+    "name": "死寂帽簷",
+    "description": {
+      "general": "獻給超越墳墓仍屹立不倒的統治者"
+    }
+  },
+  "deadCalm": {
+    "name": "死寂無風",
+    "description": {
+      "general": "「我見過這片海的海底，世上再無令我畏懼之物。」"
+    }
+  },
+  "tidemarked": {
+    "name": "潮痕印記",
+    "description": {
+      "general": "來自深海的小小紀念品"
+    }
+  },
+  "flamesFiligree": {
+    "name": "烈焰金絲",
+    "description": {
+      "general": "在火焰中鍛造出的華美飾品"
+    }
+  },
+  "piratesPanache": {
+    "name": "海盜風範",
+    "description": {
+      "general": "獻給隨心所欲的海上浪客"
+    }
+  },
+  "bloodlit": {
+    "name": "血光映照",
+    "description": {
+      "general": "復仇之火永不黯淡"
+    }
+  },
+  "cinderbrand": {
+    "name": "餘燼烙印",
+    "description": {
+      "general": "烈焰亦無法吞噬之物"
+    }
+  },
+  "barnacledBrocade": {
+    "name": "藤壺織錦",
+    "description": {
+      "general": "腐朽永遠無法吞噬你"
+    }
+  },
+  "graveplume": {
+    "name": "墓葬羽飾",
+    "description": {
+      "general": "華麗得絕不甘於消逝"
+    }
+  },
+  "dreadtread": {
+    "name": "駭步長靴",
+    "description": {
+      "general": "連驚濤駭浪也無法將你沖倒"
+    }
+  },
+  "crownOfBrine": {
+    "name": "鹽海王冠",
+    "description": {
+      "general": "由致命深海鍛造而成"
+    }
+  },
+  "cobrasGrin": {
+    "name": "眼鏡蛇獰笑",
+    "description": {
+      "general": "「至少你在臨死前能看到一張笑臉。」"
+    }
+  },
+  "vipersSight": {
+    "name": "毒蛇視線",
+    "description": {
+      "general": "在數里之外鎖定你的獵物"
+    }
+  },
+  "murkmantle": {
+    "name": "幽暗披風",
+    "description": {
+      "general": "如深淵般詭異而致命"
+    }
+  },
+  "deepfang": {
+    "name": "深淵毒牙",
+    "description": {
+      "general": "有些存在天生就是為了撕咬"
+    }
+  },
+  "coiledClaws": {
+    "name": "盤蛇利爪",
+    "description": {
+      "general": "覆鱗帶刺，提供最強防護"
+    }
+  },
+  "serpentsLash": {
+    "name": "巨蛇鞭笞",
+    "description": {
+      "general": "「船長，我的緊握永不鬆懈。」"
+    }
+  },
+  "scratchyScales": {
+    "name": "粗糙鱗甲",
+    "description": {
+      "general": "「夥計，舒適是給陸地旱鴨子享受的。」"
+    }
+  },
+  "saltySteps": {
+    "name": "鹽漬步伐",
+    "description": {
+      "general": "浸滿海鹽與堅定意志"
+    }
+  },
+  "venomfold": {
+    "name": "毒液褶皺",
+    "description": {
+      "general": "劇毒比鮮血更加濃稠"
+    }
+  },
+  "ruinvane": {
+    "name": "毀滅風標",
+    "description": {
+      "general": "還有無數之地待劫掠，無數靈魂待收割"
+    }
+  },
+  "devilsGilt": {
+    "name": "惡魔鍍金",
+    "description": {
+      "general": "外表金飾華美，內裡地獄翻湧"
+    }
+  },
+  "tyrantsGaze": {
+    "name": "暴君凝視",
+    "description": {
+      "general": "在敵人察覺之前就將其碾碎"
+    }
+  },
+  "wingsOfDamnation": {
+    "name": "詛咒之翼",
+    "description": {
+      "general": "「歡迎來到我的烈焰王朝。」"
+    }
+  },
+  "doomseeker": {
+    "name": "追厄者",
+    "description": {
+      "general": "所過之處盡是殘骸與廢墟"
+    }
+  },
+  "theHellborn": {
+    "name": "煉獄之子",
+    "description": {
+      "general": "所到之處皆掀地獄風暴"
+    }
+  },
+  "dominus": {
+    "name": "主宰者",
+    "description": {
+      "general": "整片大海只向一個名號屈服"
+    }
+  },
+  "gildedWrit": {
+    "name": "燙金詔書",
+    "description": {
+      "general": "「蠢貨，我的話就是律法。」"
+    }
+  },
+  "scorchedSkies": {
+    "name": "焦灼長空",
+    "description": {
+      "general": "將整片地平線付之一炬"
+    }
+  },
+  "flametide": {
+    "name": "烈焰狂潮",
+    "description": {
+      "general": "「船長，讓你野心的烈火蒸乾整片大洋吧。」"
+    }
+  },
+  "infernalSeal": {
+    "name": "煉獄印記",
+    "description": {
+      "general": "「下跪……或者化為灰燼。」"
+    }
+  },
+  "fiendsFinery": {
+    "name": "惡魔華服",
+    "description": {
+      "general": "盡情炫耀征服的色彩"
+    }
+  },
+  "scorchboot": {
+    "name": "焦焰戰靴",
+    "description": {
+      "general": "專為踐踏與焚毀而生"
+    }
+  },
+  "emperorsCut": {
+    "name": "帝王剪裁",
+    "description": {
+      "general": "專為王座量身訂製"
+    }
+  },
+  "crimsonCravat": {
+    "name": "猩紅領巾",
+    "description": {
+      "general": "時刻護住你的要害"
+    }
+  },
+  "emberbrim": {
+    "name": "餘燼帽簷",
+    "description": {
+      "general": "讓整個世界燃燒吧"
+    }
+  },
+  "devilsHoop": {
+    "name": "惡魔耳環",
+    "description": {
+      "general": "「這場殺戮輪迴無始無終。」"
+    }
+  },
+  "goldweaveGauntlets": {
+    "name": "金織護手",
+    "description": {
+      "general": "執掌權柄之手重如泰山"
+    }
+  },
+  "imperialClasp": {
+    "name": "帝國搭扣",
+    "description": {
+      "general": "「在我的意志下臣服吧。」"
+    }
+  },
+  "sunlitFronds": {
+    "name": "向陽棕葉",
+    "description": {
+      "general": "船長，好運與你同行"
+    }
+  },
+  "scarredHusk": {
+    "name": "傷痕船殼",
+    "description": {
+      "general": "大海會在屬於它的一切上留下印記"
+    }
+  },
+  "hellbreak": {
+    "name": "破獄狂獸",
+    "description": {
+      "general": "這頭巨獸已掙脫牢籠，烈焰熊熊"
+    }
+  },
+  "dreadplate": {
+    "name": "駭懼護板",
+    "description": {
+      "general": "「船長，願你的敵人在你面前粉身碎骨。」"
+    }
+  },
+  "peggyPaws": {
+    "name": "佩吉之爪",
+    "description": {
+      "general": "這些甲板上響起的最凶狠的腳步聲"
+    }
+  },
+  "fetterless": {
+    "name": "掙脫枷鎖",
+    "description": {
+      "general": "只懸掛屬於你自己的旗幟"
+    }
+  },
+  "ironReprisal": {
+    "name": "鋼鐵報復",
+    "description": {
+      "general": "掙脫束縛，擊碎他們"
     }
   },
   "summonedFury": {
@@ -24543,6 +25227,222 @@
     "name": "Echo Reaper",
     "description": {
       "general": "他們的遺言不過是你思緒中的一陣嗡鳴。"
+    }
+  },
+  "rageUnbound": {
+    "name": "狂怒解放",
+    "description": {
+      "general": "「船長，放出你心中的惡魔吧。」"
+    }
+  },
+  "hellsRoar": {
+    "name": "地獄咆哮",
+    "description": {
+      "general": "聽見它時，便祈禱吧"
+    }
+  },
+  "chainBreaker": {
+    "name": "斷鏈者",
+    "description": {
+      "general": "奪取世間最令人夢寐以求的財富——自由"
+    }
+  },
+  "shacklesAfire": {
+    "name": "烈焰鐐銬",
+    "description": {
+      "general": "熔斷每一節鐵鍊，鍛造屬於你的命運"
+    }
+  },
+  "devilsSpin": {
+    "name": "惡魔漩渦",
+    "description": {
+      "general": "「無論你航向何方，我都會在那裡等著。」"
+    }
+  },
+  "rustplate": {
+    "name": "鏽蝕鐵板",
+    "description": {
+      "general": "每一道劃痕都在助長你的怒火"
+    }
+  },
+  "wrathspun": {
+    "name": "怒火織帆",
+    "description": {
+      "general": "如同狂風般毫不留情"
+    }
+  },
+  "roguesShield": {
+    "name": "無賴之盾",
+    "description": {
+      "general": "「看起來挺正規的，不是嗎？」"
+    }
+  },
+  "stolenLacquer": {
+    "name": "竊來漆面",
+    "description": {
+      "general": "「夥計，老實本分可發不了財。」"
+    }
+  },
+  "gustsOFortune": {
+    "name": "幸運疾風",
+    "description": {
+      "general": "快得足以甩開律法的追捕"
+    }
+  },
+  "falseHerald": {
+    "name": "虛假紋章",
+    "description": {
+      "general": "「每面旗幟都講述著一個故事，但不必是真的。」"
+    }
+  },
+  "neptunesCurse": {
+    "name": "海神詛咒",
+    "description": {
+      "general": "當心潮生之靈的怒火"
+    }
+  },
+  "theScarredTitan": {
+    "name": "傷痕泰坦",
+    "description": {
+      "general": "每一處傷痕都將百倍奉還"
+    }
+  },
+  "sunlitDeep": {
+    "name": "晴光深海",
+    "description": {
+      "general": "順風與豐厚財富正等待著你"
+    }
+  },
+  "gallant": {
+    "name": "豪邁",
+    "description": {
+      "general": "大海迴盪著你的歡笑聲"
+    }
+  },
+  "seafoamStitch": {
+    "name": "海沫針腳",
+    "description": {
+      "general": "與大海融為一體"
+    }
+  },
+  "saltblades": {
+    "name": "鹽風之刃",
+    "description": {
+      "general": "經海鹽與烈日雙重淬鍊"
+    }
+  },
+  "eyeOfTheOcean": {
+    "name": "海洋之眼",
+    "description": {
+      "general": "每一次轉向皆由深淵親自指引"
+    }
+  },
+  "swashbuckle": {
+    "name": "豪俠腰帶",
+    "description": {
+      "general": "「唯一能把這個無賴拼湊在一起的東西。」"
+    }
+  },
+  "plunderbands": {
+    "name": "劫掠臂環",
+    "description": {
+      "general": "「把他們拽過來，狠狠擊沉。」"
+    }
+  },
+  "seafarersCharms": {
+    "name": "航海者飾物",
+    "description": {
+      "general": "於海上贏得，滿懷自豪地佩戴"
+    }
+  },
+  "blazingFeathers": {
+    "name": "熾烈羽飾",
+    "description": {
+      "general": "低調是懦夫的做派"
+    }
+  },
+  "corsairsStrands": {
+    "name": "海盜珠串",
+    "description": {
+      "general": "每一顆珠子背後都有一段故事"
+    }
+  },
+  "loosePassage": {
+    "name": "隨性長褲",
+    "description": {
+      "general": "自由與不羈並存"
+    }
+  },
+  "portscuffer": {
+    "name": "港區舊靴",
+    "description": {
+      "general": "穿得舊了，卻永不磨壞。"
+    }
+  },
+  "driftersCoat": {
+    "name": "流浪者大衣",
+    "description": {
+      "general": "從海上最好的裁縫那裡「借」來的"
+    }
+  },
+  "wavecurl": {
+    "name": "浪捲飾品",
+    "description": {
+      "general": "「夥計，財富就是靠一件件小玩意攢出來的。」"
+    }
+  },
+  "cinchOChains": {
+    "name": "鎖鏈腰帶",
+    "description": {
+      "general": "「既能繫住我的褲子，又能讓敵人提心吊膽。」"
+    }
+  },
+  "spikewrap": {
+    "name": "尖刺纏帶",
+    "description": {
+      "general": "「勒得夠緊，連痛覺都能切斷。完美。」"
+    }
+  },
+  "warpatch": {
+    "name": "戰痕眼罩",
+    "description": {
+      "general": "「丟了一隻眼，贏了一場仗。」"
+    }
+  },
+  "ironKnuckles": {
+    "name": "鐵指虎",
+    "description": {
+      "general": "打掉敵人滿嘴牙的好幫手"
+    }
+  },
+  "hothead": {
+    "name": "暴脾氣",
+    "description": {
+      "general": "勉強按住心頭怒火——大部分時候如此。"
+    }
+  },
+  "gildwings": {
+    "name": "金翼飾物",
+    "description": {
+      "general": "「船長，把你的財富貼身藏好。」"
+    }
+  },
+  "buckledown": {
+    "name": "扣緊武裝",
+    "description": {
+      "general": "你永遠不知道什麼時候會需要順手抄起一塊備用鋼鐵"
+    }
+  },
+  "skulltreader": {
+    "name": "踏骨者",
+    "description": {
+      "general": "先砸碎，絕不廢話。"
+    }
+  },
+  "studblazer": {
+    "name": "鉚釘戰衣",
+    "description": {
+      "general": "為毀滅而盛裝打扮"
     }
   }
 }

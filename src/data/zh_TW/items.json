@@ -2508,6 +2508,7 @@
     "name": "Teuling's Armor Chest",
     "description": {
       "1": "Contains a random Smuggler Pass Armor from Year 1.",
+      "2": "內含一件隨機第二年走私販通行證裝甲。",
       "general": "Contains a random Smuggler Pass Armor."
     }
   },
@@ -2515,6 +2516,7 @@
     "name": "Teuling's Furniture Chest",
     "description": {
       "1": "Contains a random Smuggler Pass Furniture from Year 1.",
+      "2": "內含一件隨機第二年走私販通行證陳設。",
       "general": "Contains a random Smuggler Pass Furniture."
     }
   },
@@ -2522,6 +2524,7 @@
     "name": "Teuling's Weapon Chest",
     "description": {
       "1": "Contains a random Smuggler Pass Weapon from Year 1.",
+      "2": "內含一件隨機第二年飛昇走私販通行證武器。",
       "general": "Contains a random Smuggler Pass Weapon."
     }
   },
@@ -3391,6 +3394,66 @@
     "name": "Treasure Chest (DMC Convoy)",
     "description": {
       "general": "這個寶箱裡裝了什麼貴重物品呢？"
+    }
+  },
+  "thunderstrike": {
+    "name": "雷霆一擊",
+    "description": {
+      "general": "這門長蛇砲的每次命中都會累積脆弱狀態，令目標四面受敵、不堪一擊。不止於打擊——而是徹底殲滅。"
+    }
+  },
+  "skyBlazer": {
+    "name": "熾天者",
+    "description": {
+      "general": "一門專攻敵方船帆的長砲，隨著烈焰蔓延威力愈發致命。點燃地平線，坐看萬物焚毀。"
+    }
+  },
+  "tidemender": {
+    "name": "癒潮者",
+    "description": {
+      "general": "一枚可自動追蹤友軍船隻的支援魚雷，移除其進水狀態並反過來恢復自身船體生命值。真正的水漲船高。"
+    }
+  },
+  "regicide": {
+    "name": "弒君者",
+    "description": {
+      "general": "專為遠距離擊碎大型戰船而設計的魚雷。畢竟，戴著王冠的人沉得最快。"
+    }
+  },
+  "soulReaverMortar": {
+    "name": "噬魂者",
+    "description": {
+      "general": "燃起滋養自身的烈火。這門臼砲每次熾烈命中都會恢復你的船體生命值。"
+    }
+  },
+  "warAria": {
+    "name": "戰火詠嘆",
+    "description": {
+      "general": "敵人的臨終哀嚎是輝煌的合唱。每擊沉一艘敵船，都會為你和附近友軍施加「凱歌」，為下一次打擊積蓄毀滅性力量。"
+    }
+  },
+  "sinewsOfSteel": {
+    "name": "鋼鐵筋骨",
+    "description": {
+      "general": "真鐵只在錘鍊中愈發堅硬。防禦狀態下吸收的每次打擊都會累積「鐵面」，隨時在危急時刻護佑你與友軍。"
+    }
+  },
+  "deathDealersTable": {
+    "name": "死神工作台",
+    "description": {
+      "general": "幕後奇才的工作台，凝結了其打磨輔助武器的畢生追求。此陳設可提升輔助武器威力並縮短裝填時間。"
+    }
+  },
+  "guardiansKnell": {
+    "name": "守護者喪鐘",
+    "description": {
+      "general": "一面集結戰旗，宣告敵人的覆滅與友軍的勝利。即便防線被破，他們也將比以往更加堅不可摧。"
+    }
+  },
+  "hippoNugget": {
+    "name": "河馬脆塊",
+    "description": {
+      "general": "精心塑成可愛河馬造型的酥脆肉塊。可愛得幾乎捨不得下口……幾乎。"
     }
   }
 }

@@ -7,7 +7,7 @@
     "src/"
   ],
   "scripts": {
-    "dev": "edgeone pages dev",
+    "dev": "edgeone pages dev --port 8083",
     "build": "tsc",
     "test:fetch_data": "node test/fetch_data.js"
   },
