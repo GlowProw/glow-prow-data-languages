@@ -370,5 +370,11 @@
   "galleonPhotomodeContestReward": "Reward for the top 10 community-voted submissions of the Galleon Photomode Contest",
   "twitchDropRequiemOfTheLostY3S2": "Twitch Drop for the Requiem of the Lost event in {{crimsonWaters}}",
   "twitchDropPlatinumGodGames": "Time-limited twitch drop during a livestream from Platinum God Games",
-  "twitchDropSupereloy77": "Time-limited twitch drop during a livestream from Supereloy77"
+  "twitchDropSupereloy77": "Time-limited twitch drop during a livestream from Supereloy77",
+  "theHelmSeasonTrialsOfTheAbyss": "Is/was purchasable in the Helm (Yanita, Houma) during {{trialsOfTheAbyss}}",
+  "williamBlackwoodRotatingStoreTrialsOfTheAbyss": "Is/was purchasable at William Blackwood's rotating store during {{trialsOfTheAbyss}}",
+  "williamBlackwoodSeasonalItemTrialsOfTheAbyss": "Is/was purchasable as seasonal item in William Blackwood's store during {{trialsOfTheAbyss}}",
+  "warEffortReward": "Reward for contributing War Assets to the seasons faction war",
+  "loversFestivalContestParticipationReward": "Reward for participating in the Lovers Festival Screenshot Contest",
+  "premiumPassPurchaseReward": "Reward when purchasing the seasonal Premium Pass in the Ubisoft Ingame Store"
 }
