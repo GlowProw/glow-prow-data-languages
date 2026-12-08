@@ -580,5 +580,13 @@
       "命中弱點時，可獲得「穿孔」效果，持續 10 秒",
       "「穿孔」生效時，裝有「穿孔」模組的武器所發射之投射物可貫穿目標，對目標後方最多 3 名敵人造成 %s-%s% 傷害"
     ]
+  },
+  "fusillade": {
+    "name": "Fusillade",
+    "description": "Torpedoes are fired in 3 sequential waves from each salvo, with a short delay between each wave. Each torpedo deals %s-%s% of the original damage, gaining 1% increased damage per 10m travelled past 200m"
+  },
+  "judgement": {
+    "name": "Judgement",
+    "description": "Landing 4 consecutive projectile hits on an enemy ship applies Judgement to them. After 5 seconds, Judgement deals %s-%s% Explosive Damage to enemy ships within 200m. 30s cooldown"
   }
 }

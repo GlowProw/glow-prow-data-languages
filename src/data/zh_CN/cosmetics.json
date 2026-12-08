@@ -22406,43 +22406,43 @@
   "raidersScar": {
     "name": "掠夺者之痕",
     "description": {
-      "general": ""
+      "general": "荒野不是用来驯服，而是用来统治的"
     }
   },
   "windriderSP": {
     "name": "驭风",
     "description": {
-      "general": ""
+      "general": "驾驭狂风，迎着风暴出击"
     }
   },
   "bloodiedCanopy": {
     "name": "染血帆幕",
     "description": {
-      "general": ""
+      "general": "“每面船帆都在滴落警示……”"
     }
   },
   "clawsOfConquest": {
     "name": "征服之爪",
     "description": {
-      "general": ""
+      "general": "在荒野中，唯靠利爪与狡智才能得以生存"
     }
   },
   "emeraldWildbark": {
     "name": "翡翠野木",
     "description": {
-      "general": ""
+      "general": "“朋友，耐心利爪将横扫一切。”"
     }
   },
   "stormHowler": {
     "name": "风暴嚎叫者",
     "description": {
-      "general": ""
+      "general": "大海，属于野性"
     }
   },
   "nightStalker": {
     "name": "夜行猎手",
     "description": {
-      "general": ""
+      "general": "“风中飘来恐惧的气息。”"
     }
   },
   "warBellow": {
@@ -24507,6 +24507,42 @@
     "name": "劫骸掠骨",
     "description": {
       "general": "每一发都携带着诅咒"
+    }
+  },
+  "goldspill": {
+    "name": "Goldspill",
+    "description": {
+      "general": "“船长，别把宝贝跟丢喽。”"
+    }
+  },
+  "luckyTheYuleKitty": {
+    "name": "Lucky the Yule Kitty",
+    "description": {
+      "general": "毫无疑问，我从没见过比拉奇更老练的水手……呃，水猫"
+    }
+  },
+  "summonedFury": {
+    "name": "Summoned Fury",
+    "description": {
+      "general": "唯有厚利才值得出手"
+    }
+  },
+  "tasteForPower": {
+    "name": "Taste for Power",
+    "description": {
+      "general": "尝过奢华滋味后，再也无法回归平庸岁月"
+    }
+  },
+  "nightsMandate": {
+    "name": "Night's Mandate",
+    "description": {
+      "general": "对方潜伏于暗影，你亦如是"
+    }
+  },
+  "echoReaper": {
+    "name": "Echo Reaper",
+    "description": {
+      "general": "他们的临终言语，不过在你心间留下轻响"
     }
   }
 }

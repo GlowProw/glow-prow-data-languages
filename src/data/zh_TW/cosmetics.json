@@ -22406,43 +22406,43 @@
   "raidersScar": {
     "name": "劫掠者傷疤",
     "description": {
-      "general": ""
+      "general": "不要馴化野性，要統治它。"
     }
   },
   "windriderSP": {
     "name": "逐風者",
     "description": {
-      "general": ""
+      "general": "駕馭強風，在風暴中出擊。"
     }
   },
   "bloodiedCanopy": {
     "name": "染血船帆",
     "description": {
-      "general": ""
+      "general": "「每一面帆都滴著警告……」"
     }
   },
   "clawsOfConquest": {
     "name": "征服之爪",
     "description": {
-      "general": ""
+      "general": "在荒野中，唯有爪子與智慧能保你生存。"
     }
   },
   "emeraldWildbark": {
     "name": "祖母綠荒紋",
     "description": {
-      "general": ""
+      "general": "「有耐心的爪子能抓到一切，朋友。」"
     }
   },
   "stormHowler": {
     "name": "風暴咆哮者",
     "description": {
-      "general": ""
+      "general": "海洋屬於野性。"
     }
   },
   "nightStalker": {
     "name": "暗夜追獵者",
     "description": {
-      "general": ""
+      "general": "「我聞到了風中的恐懼。」"
     }
   },
   "warBellow": {
@@ -24507,6 +24507,42 @@
     "name": "白骨洗劫者",
     "description": {
       "general": "每一發射擊都帶著詛咒。"
+    }
+  },
+  "goldspill": {
+    "name": "Goldspill",
+    "description": {
+      "general": "「盯緊你的獎賞，船長。」"
+    }
+  },
+  "luckyTheYuleKitty": {
+    "name": "Lucky the Yule Kitty",
+    "description": {
+      "general": "我就直說吧，「幸運」是我所知經驗最豐富的耶魯節海狗……呃……海貓。"
+    }
+  },
+  "summonedFury": {
+    "name": "Summoned Fury",
+    "description": {
+      "general": "你只在戰利品值得的時候出手。"
+    }
+  },
+  "tasteForPower": {
+    "name": "Taste for Power",
+    "description": {
+      "general": "你已嚐過富裕的滋味，別無他求。"
+    }
+  },
+  "nightsMandate": {
+    "name": "Night's Mandate",
+    "description": {
+      "general": "他們潛伏於暗影中，你也是。"
+    }
+  },
+  "echoReaper": {
+    "name": "Echo Reaper",
+    "description": {
+      "general": "他們的遺言不過是你思緒中的一陣嗡鳴。"
     }
   }
 }

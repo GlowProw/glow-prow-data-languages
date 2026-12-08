@@ -275,5 +275,141 @@
   },
   "shatteredSeas": {
     "description": "船长，你准备好勇闯破碎之海了吗？"
+  },
+  "trialsOfTheAbyss": {
+    "description": "",
+    "data": {
+      "timeLimitedEvent": {
+        "name": "限时活动",
+        "description": []
+      },
+      "azureSolstice": {
+        "name": "蔚蓝至日",
+        "description": [
+          "击败蔚蓝舰队，夺得独特奖励"
+        ]
+      },
+      "eliteWarship": {
+        "name": "精英战船",
+        "description": []
+      },
+      "abyssalDefiler": {
+        "name": "深渊亵渎者",
+        "description": [
+          "全新精英战船"
+        ]
+      },
+      "theMizerja": {
+        "name": "苦痛号",
+        "description": [
+          "精英战船"
+        ]
+      },
+      "abyssalEnvoy": {
+        "name": "深渊使者号",
+        "description": [
+          "精英战船"
+        ]
+      },
+      "theSoleilRoyal": {
+        "name": "皇家烈阳号",
+        "description": [
+          "精英战船"
+        ]
+      },
+      "theOpwelling": {
+        "name": "冲动号",
+        "description": [
+          "精英战船"
+        ]
+      },
+      "commanderZhang": {
+        "name": "张提督",
+        "description": [
+          "精英战船"
+        ]
+      },
+      "seasonalEvent": {
+        "name": "赛季活动",
+        "description": []
+      },
+      "factionWar": {
+        "name": "阵营战争",
+        "description": [
+          "最后机会"
+        ]
+      },
+      "skySerpent": {
+        "name": "空之巨蛇",
+        "description": []
+      },
+      "elderShadowbeast": {
+        "name": "上古影龙",
+        "description": [
+          "空之巨蛇"
+        ]
+      },
+      "specialEvent": {
+        "name": "特别活动",
+        "description": []
+      },
+      "abyssalEssenceBoost": {
+        "name": "深渊精华增益",
+        "description": [
+          "周末特别活动（深渊精华加成）",
+          "特别活动"
+        ]
+      },
+      "infamyBoost": {
+        "name": "恶名加成",
+        "description": [
+          "特别活动"
+        ]
+      },
+      "azureBoost": {
+        "name": "蔚蓝加成",
+        "description": [
+          "特别活动"
+        ]
+      },
+      "gildmarksBoost": {
+        "name": "镀金马克加成",
+        "description": [
+          "特别活动"
+        ]
+      },
+      "smugglerBoost": {
+        "name": "走私贩加成",
+        "description": [
+          "特别活动"
+        ]
+      },
+      "seasonalBoss": {
+        "name": "赛季首领",
+        "description": []
+      },
+      "vikramRajan": {
+        "name": "维克莱姆·拉詹",
+        "description": [
+          "赛季首领"
+        ]
+      },
+      "philippeLaPeste": {
+        "name": "菲力浦·拉佩斯特",
+        "description": [
+          "赛季首领"
+        ]
+      },
+      "seaMonster": {
+        "name": "海怪",
+        "description": []
+      },
+      "zamaharibu": {
+        "name": "萨马哈利布",
+        "description": [
+          "海怪"
+        ]
+      }
+    }
   }
 }
