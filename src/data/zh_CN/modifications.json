@@ -582,11 +582,11 @@
     ]
   },
   "fusillade": {
-    "name": "Fusillade",
-    "description": "Torpedoes are fired in 3 sequential waves from each salvo, with a short delay between each wave. Each torpedo deals %s-%s% of the original damage, gaining 1% increased damage per 10m travelled past 200m"
+    "name": "齐射",
+    "description": "每次齐射将分3波连续发射鱼雷，每波之间有短暂间隔。每枚鱼雷造成原伤害的%s-%s%，超过200米后每航行10米伤害提升1%"
   },
   "judgement": {
-    "name": "Judgement",
-    "description": "Landing 4 consecutive projectile hits on an enemy ship applies Judgement to them. After 5 seconds, Judgement deals %s-%s% Explosive Damage to enemy ships within 200m. 30s cooldown"
+    "name": "审判",
+    "description": "连续4发炮弹命中敌舰时对其施加“审判”。5秒后，“审判”会对200米内的敌舰造成%s-%s%爆炸伤害。冷却时间30秒"
   }
 }
