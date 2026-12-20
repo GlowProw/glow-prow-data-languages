@@ -908,6 +908,109 @@
       "修理加成 +3%"
     ]
   },
+  "unbreakableForce": {
+    "name": "Unbreakable Force",
+    "description": [
+      "When in combat and above 30% max Health, convert Health to Shield at a rate of 1.5% max Health per second.",
+      "Generate 1 stack of Impetus for every 4.5% of max Health converted.",
+      "Generating Impetus increases Shield Generation by 3% for 5s (Max 5)."
+    ]
+  },
+  "recklessAbandon": {
+    "name": "魯莽棄絕",
+    "description": [
+      "Generating Impetus increases Weapon Damage for 10s based on missing Hull Health, up to 50% at 80% missing health."
+    ]
+  },
+  "exposedWeakness": {
+    "name": "Exposed Weakness",
+    "description": [
+      "Generating Impetus reduces the Damage Resistance of enemies within 200m by 5% for 15s, up to 25%.",
+      "Effect is halved against Elites."
+    ]
+  },
+  "defiantOrder": {
+    "name": "Defiant Order",
+    "description": [
+      "When at or above 15 stacks of Impetus, fire an auxiliary weapon to consume 15 stacks and drain 99% of Hull Health to activate Defiant for 8s, becoming invulnerable, unable to repair, and gaining 50% increased Weapon Fire Rate and 50% reduced Reload Time.",
+      "While under the Defiant effect, every 100000 weapon damage dealt generates 1 stack of Defiance (max 10), while every kill generates 5 stacks of Defiance. When Defiant expires, repair a percentage of Hull Health equal to the number of Defiance stacks squared.",
+      "Effect triggers automatically below 10% max Hull Health, and has a cooldown of 5s."
+    ]
+  },
+  "siphonOrder": {
+    "name": "Siphon Order",
+    "description": [
+      "When at or above 15 stacks of Impetus, fire an Auxiliary weapon to consume 15 stacks and gain 15% Soul Mending on all weapons for 10s.",
+      "During this time, excess healing is converted to Shield.",
+      "At the end of the duration, apply Shield equal to 25% of owned Shield to all nearby allies within 300m."
+    ]
+  },
+  "fireshipOrder": {
+    "name": "Fireship Order",
+    "description": [
+      "When at or above 15 stacks of Impetus, fire an Auxiliary weapon to consume 15 stacks and activate Fireship for 8s.",
+      "When Fireship expires, explode in a radius of 250m and deal Burning & Explosive damage equal to 15% of your max Health for every 10m travelled while Fireship was active.",
+      "This explosion also applies Ablaze to enemies within 150m."
+    ]
+  },
+  "rakingFire": {
+    "name": "Raking Fire",
+    "description": [
+      "Generate 1 stack of Impetus on landing 3 or more hits with one shot.",
+      "This effect can only trigger once every 10s."
+    ]
+  },
+  "ironcladVolley": {
+    "name": "Ironclad Volley",
+    "description": [
+      "Increases Weapon Damage and Repair Amount by 20% for 10s when generating Shield greater than 10% of your maximum Hull Health."
+    ]
+  },
+  "rallyingFury": {
+    "name": "Rallying Fury",
+    "description": [
+      "Increases Weapon Damage and Repair Amount by 15% for 10s when healing an ally for 5% of their maximum health."
+    ]
+  },
+  "ironResolve": {
+    "name": "Iron Resolve",
+    "description": [
+      "Generate 1 stack of Impetus on bracing damage equal to 20% of max brace health.",
+      "This effect can only trigger once every 10s."
+    ]
+  },
+  "shieldedAdvance": {
+    "name": "Shielded Advance",
+    "description": [
+      "Generate 1 stack of Impetus when protected by Shield for 15s.",
+      "Duration is reset if Shield is lost."
+    ]
+  },
+  "partingGift": {
+    "name": "Parting Gift",
+    "description": [
+      "Attach a timed explosive on successful Rams or Crew Attacks that deals 200% of the Ram/Crew Attack damage in a 250m radius after 5s.",
+      "Hitting a weakpoint on the target during this time immediately triggers the explosion and increases its damage by 50%."
+    ]
+  },
+  "crushingSalvo": {
+    "name": "Crushing Salvo",
+    "description": [
+      "Increases Quadrant Weapon Damage by 30%, but reduces Quadrant Weapon Projectile Speed by 25%."
+    ]
+  },
+  "franticSalvo": {
+    "name": "Frantic Salvo",
+    "description": [
+      "Increases Quadrant Weapon Firing Rate by 50%, but increases Quadrant Weapon Reload Time by 30%."
+    ]
+  },
+  "volleyLine": {
+    "name": "Volley Line",
+    "description": [
+      "Increases Weapon Damage by 10% for each nearby ally player within 300m, up to 30%."
+    ]
+  },
   "weaponDamageIncrease": {
     "name": "武器伤害提升",
     "description": [
