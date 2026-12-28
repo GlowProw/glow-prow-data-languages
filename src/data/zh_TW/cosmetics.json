@@ -504,7 +504,7 @@
     }
   },
   "grimsySwashbucklers": {
-    "name": "Grimsy Swashbucklers",
+    "name": "邋遢的海盜",
     "description": {
       "general": "從外觀和散發的氣味來判斷，他們當過無數艘船的船員。"
     }
@@ -1068,7 +1068,7 @@
     }
   },
   "bloodAndTar": {
-    "name": "Blood & Tar",
+    "name": "鮮血與焦油",
     "description": {
       "general": "船體會記得它啜飲過的每一道血腥靈魂……"
     }
@@ -1128,7 +1128,7 @@
     }
   },
   "royalBileAndBlues": {
-    "name": "Royal Bile & Blues",
+    "name": "皇室膽藍",
     "description": {
       "general": "直到距離近得能決定對方的命運。"
     }
@@ -3552,7 +3552,7 @@
     }
   },
   "moonlightMenance": {
-    "name": "Moonlight Menance",
+    "name": "月光威脅",
     "description": {
       "general": "你在月光的遮掩之下完成殺戮。"
     }
@@ -4764,7 +4764,7 @@
     }
   },
   "gaudyFingerband": {
-    "name": "Gaudy Fignerband",
+    "name": "花俏指套",
     "description": {
       "general": "鬥毆時很沒用。"
     }
@@ -5082,7 +5082,7 @@
     }
   },
   "vendettaBelt": {
-    "name": "Vendettta Belt",
+    "name": "宿怨皮帶",
     "description": {
       "general": "經過歲月與宿怨的侵蝕。"
     }
@@ -6522,7 +6522,7 @@
     }
   },
   "boundlessHorizon": {
-    "name": "Boundless Horizon",
+    "name": "無際海平線",
     "description": {
       "general": "「從海洋到天空，我們要揭開這個世界的祕密。」"
     }
@@ -9336,7 +9336,7 @@
     }
   },
   "flashAndThunder": {
-    "name": "Flash & Thunder",
+    "name": "閃電與雷霆",
     "description": {
       "general": "把煩惱留在碼頭，甩掉唱衰的人。"
     }
@@ -9768,7 +9768,7 @@
     }
   },
   "goldAndSilver": {
-    "name": "Gold & Silver",
+    "name": "鑲金戴銀",
     "description": {
       "general": "多到你能把這些東西穿在外面。"
     }
@@ -10818,7 +10818,7 @@
     }
   },
   "plumAndElm": {
-    "name": "Plum & Elm",
+    "name": "李木和榆木",
     "description": {
       "general": "它們是你航行時的羽翼。"
     }
@@ -11850,7 +11850,7 @@
     }
   },
   "calmAndCollected": {
-    "name": "Calm and Collected",
+    "name": "冷靜自持",
     "description": {
       "general": "得有開放的心胸才能獲得。"
     }
@@ -12600,7 +12600,7 @@
     }
   },
   "doomAndGloom": {
-    "name": "Doom & Gloom",
+    "name": "厄運與陰霾",
     "description": {
       "general": "如同你靈魂的汙點一般黑暗。"
     }
@@ -14814,7 +14814,7 @@
     }
   },
   "chalkAndCoal": {
-    "name": "Chalk & Coal",
+    "name": "粉白與碳黑",
     "description": {
       "general": "「呃，我們的油漆不夠刷上層甲板。」"
     }
@@ -15408,7 +15408,7 @@
     }
   },
   "bronzeAndSilver": {
-    "name": "Bronze & Silver",
+    "name": "銅與銀",
     "description": {
       "general": "願它們不再困擾你。"
     }
@@ -16404,7 +16404,7 @@
     }
   },
   "smoothAndSleek": {
-    "name": "Smooth & Sleek",
+    "name": "光滑柔順",
     "description": {
       "general": "銀、黑、藍三色在風中飄揚。"
     }
@@ -17454,7 +17454,7 @@
     }
   },
   "idealicPlumage": {
-    "name": "Idealic Plumeage",
+    "name": "理想羽飾",
     "description": {
       "general": "每根羽毛都代表一名被殺的海盜。"
     }
@@ -18912,7 +18912,7 @@
     }
   },
   "shroudToRegret": {
-    "name": "Shroud to Regret",
+    "name": "懊悔之幕",
     "description": {
       "general": "How long for it all to end"
     }
@@ -20070,7 +20070,7 @@
     }
   },
   "venemousFang": {
-    "name": "Venemous Fang",
+    "name": "劇毒尖牙",
     "description": {
       "general": "「你身上帶有死亡的印記。」"
     }
@@ -22536,7 +22536,7 @@
     }
   },
   "bonecharkOak": {
-    "name": "Bonechark Oak",
+    "name": "骨炭橡木",
     "description": {
       "general": "把敵人的灰燼四散於海風。"
     }
@@ -23316,7 +23316,7 @@
     }
   },
   "barbedbone": {
-    "name": "Barbed Bone",
+    "name": "倒刺骨",
     "description": {
       "general": "倒鉤已準備好見血。"
     }
@@ -24510,7 +24510,7 @@
     }
   },
   "goldspill": {
-    "name": "Goldspill",
+    "name": "金流",
     "description": {
       "general": "「盯緊你的獎賞，船長。」"
     }
@@ -24582,7 +24582,7 @@
     }
   },
   "luckyTheYuleKitty": {
-    "name": "Lucky the Yule Kitty",
+    "name": "耶魯節小貓「幸運」",
     "description": {
       "general": "我就直說吧，「幸運」是我所知經驗最豐富的耶魯節海狗……呃……海貓。"
     }
@@ -25206,25 +25206,25 @@
     }
   },
   "summonedFury": {
-    "name": "Summoned Fury",
+    "name": "召喚之怒",
     "description": {
       "general": "你只在戰利品值得的時候出手。"
     }
   },
   "tasteForPower": {
-    "name": "Taste for Power",
+    "name": "權力滋味",
     "description": {
       "general": "你已嚐過富裕的滋味，別無他求。"
     }
   },
   "nightsMandate": {
-    "name": "Night's Mandate",
+    "name": "夜之詔令",
     "description": {
       "general": "他們潛伏於暗影中，你也是。"
     }
   },
   "echoReaper": {
-    "name": "Echo Reaper",
+    "name": "回聲收割者",
     "description": {
       "general": "他們的遺言不過是你思緒中的一陣嗡鳴。"
     }

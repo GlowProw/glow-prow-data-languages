@@ -37,7 +37,7 @@
       "2": "可稍微提升採集植物的效率。",
       "3": "可進一步提升採集植物的效率。",
       "4": "可大幅提升採集植物的效率。有機率產生額外收穫。",
-      "5": "Harvests plants with significant increased efficiency. Grants the opportunity for an extra bonus yield.",
+      "5": "可顯著提升採集植物的效率。有機率進一步產生額外收穫。",
       "general": "可讓你從植物採集纖維，以便製作物品。"
     }
   },
@@ -47,7 +47,7 @@
       "2": "可稍微提升伐木的效率。",
       "3": "可進一步提升伐木的效率。",
       "4": "可大幅提升伐木的效率。有機率產生額外的收穫。",
-      "5": "Harvests trees with significant increased efficiency. Grants the opportunity for an extra bonus yield.",
+      "5": "可顯著提升伐木的效率。有機率進一步產生額外收穫。",
       "general": "可讓你從樹木採集木材，以便製作物品。"
     }
   },
@@ -244,7 +244,7 @@
   "shalei": {
     "name": "鯊雷",
     "description": {
-      "general": "Fires high-explosive torpedos that can damage multiple targets. Torpedos deal double damage after being armed. Cannot target structures."
+      "general": "可發射高爆水雷，對多個目標造成傷害。水雷在完成引爆準備後能造成兩倍傷害。無法鎖定結構。"
     }
   },
   "rahmasAmbition": {
@@ -284,7 +284,7 @@
     }
   },
   "kallinikosFlame": {
-    "name": "Kallinikos Flame",
+    "name": "加利尼科斯之火",
     "description": {
       "general": "可在近距釋放液態火焰，非常適合用來焚燒目標。它的火焰能夠使敵人無法抵禦船員攻擊。"
     }
@@ -377,7 +377,7 @@
     }
   },
   "enhancedRepairKit": {
-    "name": "Enhanced Repair Kit",
+    "name": "強化修理包",
     "description": {
       "1": "能以小幅百分比修理船體。",
       "2": "能以適度百分比修理船體。",
@@ -466,7 +466,7 @@
   "grilledScrewpine": {
     "name": "烤露兜樹果",
     "description": {
-      "general": "These sweet cakes are filled with screwpine and the grilled in pandan leaves to give their green color."
+      "general": "這種甜品裡面會塞滿露兜樹果，並包覆著七葉蘭將外層烤成綠色。"
     }
   },
   "grilledVegetables": {
@@ -508,7 +508,7 @@
   "ndiziNaNyama": {
     "name": "大蕉燉雞",
     "description": {
-      "general": "A plantains-based stwe with chicken. A fragant meshing of the sweet and savory."
+      "general": "以大蕉為基底的燉雞料理。甜鹹交融、香氣四溢。"
     }
   },
   "ragout": {
@@ -538,7 +538,7 @@
   "mchuziWaKuharibu": {
     "name": "滅絕龍肉醬",
     "description": {
-      "general": "The meat of Kuharibu, carefully wrapped in a blend of tomatoes and spies, and then baked in sweet coconut milk with local roots."
+      "general": "將香料和番茄混合後小心地覆蓋在滅絕龍肉上面，並整個泡在甜椰漿中，佐以在地的植物根莖來烘烤。"
     }
   },
   "otakOtak": {
@@ -734,7 +734,7 @@
     }
   },
   "demicannonWorks": {
-    "name": "Demi-cannon Works",
+    "name": "半加農炮加工裝置",
     "description": {
       "general": "Daman always wanted to spit fire at his foes. Until one day, they spat back..."
     }
@@ -1455,7 +1455,7 @@
   "hongYiPao": {
     "name": "紅衣大炮",
     "description": {
-      "general": "These Imperial guns of Portuguese design infuse incense from the Far East into their shells, triggering agression when inhaled."
+      "general": "這種葡萄牙式帝國槍炮的彈藥中注入了來自遠東的薰香，吸入後會引起很強的攻擊性。"
     }
   },
   "heavensMandate": {
@@ -1513,7 +1513,7 @@
     }
   },
   "kinckelsLaboratory": {
-    "name": "Kinckel's Laboratory",
+    "name": "金克爾的化工廠",
     "description": {
       "general": "從荷商將軍隨從那竊取的計畫，其中包含提升迫擊炮武器威力的祕密。"
     }
@@ -1906,31 +1906,31 @@
   "heydensGuard": {
     "name": "海登之護",
     "description": {
-      "general": "Nullifies all damage of the Ablaze status effect while Bracing, and fortifies against burning weapons. Designed to stand against the Ungwana in all their fury."
+      "general": "防備時可減免所有點燃狀態效果的傷害，並可抵禦火焰武器。專門用來抵禦烏瓜納人的怒火。"
     }
   },
   "nocturneHeart": {
     "name": "夜曲之心",
     "description": {
-      "general": "Increases weapon damage while at the height of Hull Health. Favored among Sainte-Anne raiders who are known for striking and vanishing untouched."
+      "general": "船體生命值充足時，可提升武器傷害。深受聖亞納的劫掠者喜愛，他們以攻擊後能毫髮無傷地消失而聞名。"
     }
   },
   "silverSentinel": {
     "name": "銀之哨兵",
     "description": {
-      "general": "Enhances Bracing which nullifies some damage, especially when well-timed."
+      "general": "強化防備，能夠減免部分傷害，時機掌握得當時效果更佳。"
     }
   },
   "divineWind": {
     "name": "神風",
     "description": {
-      "general": "Encased in a storm-dark scales, this bombard summons a lightning strike seconds after a shot lands, electrifying nearby foes."
+      "general": "這門投石炮包覆著如風暴雲一般黑暗的鱗甲，會在命中的數秒後召喚閃電，電擊附近的敵人。"
     }
   },
   "floodingBombard": {
     "name": "進水投石炮",
     "description": {
-      "general": "Rains a hail of destructive shells, damaging multiple foes in an area. Suited to blasting holes in enemy hulls and causing them to be Flooded."
+      "general": "可投射一連串破壞性炮彈，對區域內數個敵人造成傷害。適合用來在敵方船體上打出洞口，使敵人陷入進水狀態。"
     }
   },
   "tearingLongGun": {
@@ -1942,13 +1942,13 @@
   "farscourge": {
     "name": "遠禍",
     "description": {
-      "general": "A weapon torged by dishonorable scallywags, striking from afar to leave hulls Punctured and decks Flooded. Also adept at rendering ships vulnerable to Crew Attacks."
+      "general": "由不名譽的惡棍鍛造的邪惡兵器，能從遠處攻擊並刺傷敵方船體，並使甲板進水，還能夠使敵方船隻無法抵禦船員攻擊。"
     }
   },
   "langeKartouwe": {
     "name": "大卡圖韋",
     "description": {
-      "general": "A marvel of Dutch engineering that shoots off explosive flares, culminating in a delayed explosion. Its shots also deal increased damage to enemy fortifications."
+      "general": "荷蘭的工程奇觀，可發射能爆炸彈藥，進而醞釀延遲爆炸。它還能對敵方防禦工事造成額外傷害。"
     }
   },
   "alecto": {
@@ -1960,19 +1960,19 @@
   "explosiveDemicannon": {
     "name": "爆炸半加農炮",
     "description": {
-      "general": "A medium-sized cannon that rips targets apart at close range. Its shots deliver concussive blasts, causing the crew to be Shell-Shocked and unable to fire weapons for a short period."
+      "general": "可射出致命彈片的中型大炮，能撕裂位於近距的目標。它的炮擊造成強烈震撼，令敵方船員陷入炮震狀態並暫時無法發射武器。"
     }
   },
   "piercingDemicannon": {
     "name": "穿刺半加農炮",
     "description": {
-      "general": "A medium-sized cannon that rips targets apart at close range by firing deadly shrapnel. Also weakens their armor by leaving their hulls Punctured."
+      "general": "可射出致命彈片的中型大炮，能撕裂位於近距的目標。還能讓敵方船體陷入刺傷狀態，進而弱化敵人的裝甲。"
     }
   },
   "kleineKartouwe": {
     "name": "小卡圖韋",
     "description": {
-      "general": "Compact yet deadly, this bronze cannon delivers explosive rounds that can trigger a second, delayed explosion."
+      "general": "這門青銅大炮雖然小巧卻危險，能夠發射爆炸彈藥，引發第二輪延遲爆炸。"
     }
   },
   "fireCulverin": {
@@ -1984,7 +1984,7 @@
   "brickbreaker": {
     "name": "破磚",
     "description": {
-      "general": "The steel bores of this hardened cannon deliver explosive shells that excel at destroying fortifications."
+      "general": "這門經過強化的鋼製大炮能投射爆炸炮彈，特別適合摧毀防禦工事。"
     }
   },
   "urbansGreatGun": {
@@ -2044,7 +2044,7 @@
   "mortarGrinder": {
     "name": "迫擊炮砂輪機",
     "description": {
-      "general": "A specialized station used to hone mortar barrels, resulting in faster shots."
+      "general": "專門打磨迫擊炮炮管的工作站，可提升彈藥速度。"
     }
   },
   "infamyChest": {
@@ -2074,13 +2074,13 @@
   "summerStashChest": {
     "name": "夏日儲物箱",
     "description": {
-      "general": "Reward for turning in Ice to Yanita."
+      "general": "把冰交給雅妮塔的獎勵。"
     }
   },
   "azureCache": {
     "name": "蔚藍儲物箱",
     "description": {
-      "general": "A cache a merchant ship of the Azure Fleet. It seems to sap the very warmth from the surrounding air."
+      "general": "來自「蔚藍艦隊」商船的儲物箱。它似乎會吸走周遭空氣中的溫度。"
     }
   },
   "azureStrongbox": {
@@ -2090,7 +2090,7 @@
     }
   },
   "ogreKingCosmeticsChest": {
-    "name": "Ogre King Cosmetics Chest",
+    "name": "食人魔大王造型箱子",
     "description": {
       "general": "An opulent chest which may contain cosmetics from the The Ogre King Glory Set"
     }
@@ -2132,7 +2132,7 @@
     }
   },
   "legacyCache": {
-    "name": "Legacy Cache",
+    "name": "傳承儲物箱",
     "description": {
       "general": "一系列稀有的裝備，包含上個季度的物品。"
     }
@@ -2164,7 +2164,7 @@
   "chorusFleetStrongbox": {
     "name": "合唱艦隊保險箱",
     "description": {
-      "general": "A rightly sealed strongbox containing items that once belonged to the Hubac Twins."
+      "general": "緊緊密封的保險箱，裡面裝著曾經屬於胡巴奇雙胞胎的物品。"
     }
   },
   "nianStrongbox": {
@@ -2186,15 +2186,15 @@
     }
   },
   "roninCosmeticsChest": {
-    "name": "Ronin Cosmetics Chest",
+    "name": "浪人造型箱子",
     "description": {
       "general": "An opulent chest which may contain cosmetics from the Ronin Ship Set"
     }
   },
   "sengokuNightsCosmeticsChest": {
-    "name": "Sengoku Nights Cosmetics Chest",
+    "name": "戰國暗夜造型箱子",
     "description": {
-      "general": "An opulent chest which may contain cosmetics from the The Sengoku Nights Set"
+      "general": "華麗的箱子，裡面可能有屬於「戰國暗夜套組」的造型。"
     }
   },
   "risenZamaharibuChest": {
@@ -2272,7 +2272,7 @@
   "phoenixsTalonChest": {
     "name": "鳳爪幫寶箱",
     "description": {
-      "general": "A treasure chest seized from the Phoenix's Talon Ship"
+      "general": "從鳳爪幫船隻上搶來的寶箱。"
     }
   },
   "phoenixsTalonStrongbox": {
@@ -2357,19 +2357,19 @@
   "thunderDragonCannon": {
     "name": "雷龍大炮",
     "description": {
-      "general": "Summons lightning strikes while ripping sails to shreds, its muzzle roars with the might of seven thunders."
+      "general": "召喚閃電並撕裂船帆。它的炮口能發出七雷的神威。"
     }
   },
   "ashbreaker": {
     "name": "灰燼破壞者",
     "description": {
-      "general": "Blessed by the priests of Fara, this bombard causes Burning damage to increase the build-up rate of the Vulnerable status effect. Wielded by agressive captains to unleash a deadly combination of flame and Crew Attacks."
+      "general": "這門投石炮受到法拉祭司祝福，能造成燃燒傷害並提升「脆弱度」狀態效果的累積速度。適合具有侵略性的船長使用，能達成火焰和船員攻擊的致命組合。"
     }
   },
   "hellgateSerpent": {
     "name": "獄門毒蛇",
     "description": {
-      "general": "Dark spirits are called upon each torpedo, dealing Burning damage while mending your own ship. The further the accursed torpedoes travel, the more Hull Health is restored."
+      "general": "能部署帶有暗靈詛咒的水雷，可在造成燃燒傷害的同時修理自身船隻。受詛咒的水雷移動越遠，就能回復越多船體生命值。"
     }
   },
   "stormVigil": {
@@ -2381,7 +2381,7 @@
   "spiritcaller": {
     "name": "招魂者",
     "description": {
-      "general": "Deploys the Spirit Beacon buoy, which deals damage, slows, and weakens armor of enemy ships. It also renders Weeping Specters vulnerable to damage. Used by Rempah ritualists to trap wandering spirits before they drag ships to the deep."
+      "general": "能部署靈魂信標浮標，可造成傷害、緩速敵方船隻並削弱裝甲。同時使哭泣幽靈無法抵禦傷害。倫帕祭司會用它來困住遊魂，防止祂們將船隻拖入深海。"
     }
   },
   "harrowguard": {
@@ -2393,13 +2393,13 @@
   "wyrmhide": {
     "name": "蛟龍皮",
     "description": {
-      "general": "Exceptional defense against structures. Provides a greater protection when stationary or at half-sails. The pride of Compagnie war barques that shattered fort after fort off the Coast of Africa."
+      "general": "可提供極高的結構傷害抗性。能在船隻處於靜止或半帆狀態時提供更好的保護。取自皇司引以為傲的戰鬥末桅縱帆船，它們粉碎了非洲海岸一個又一個的要塞。"
     }
   },
   "novaArma": {
     "name": "新星裝甲",
     "description": {
-      "general": "A reactive armor that triggers an explosion when hit while bracing. An ingenious design from the Old World that protects a ship while retaliating against its foes."
+      "general": "反應式裝甲，在防備時受到攻擊會觸發爆炸。這是來自舊世界的巧妙設計，能在保護船隻的同時反擊敵人。"
     }
   },
   "trunnionFurnace": {
@@ -2411,7 +2411,7 @@
   "acceleratedGunrailSmithy": {
     "name": "加速炮軌鍛造坊",
     "description": {
-      "general": "Custom rails and smithing rigs speed up reloads and boost Auxiliary weapon damage. Just don't stop to admire the sparks."
+      "general": "特製炮軌和鍛造設備，可提升裝填速度與輔助武器傷害。但別停下來欣賞火花。"
     }
   },
   "ammoPrimingBench": {
@@ -2977,7 +2977,7 @@
   "krakenInkGlands": {
     "name": "克拉肯墨囊",
     "description": {
-      "general": "Toxic glands from the Kraken, filled with corrosive venom strong enough to burn through hull and and flesh"
+      "general": "來自克拉肯的劇毒腺體，充滿腐蝕性毒液，足以燒穿船體與血肉。"
     }
   },
   "krakenChest": {
@@ -3367,7 +3367,7 @@
     }
   },
   "mysteriousChest": {
-    "name": "Mysterious Chest",
+    "name": "神祕箱子",
     "description": {
       "general": "裡面會不會有什麼稀有的東西？"
     }
