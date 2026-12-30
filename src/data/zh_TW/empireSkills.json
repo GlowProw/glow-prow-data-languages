@@ -5,9 +5,9 @@
   "improvedLaboratoryEquipment": {
     "name": "Improved Laboratory Equipment",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Distites the refinement time of Helm Wares at the Laboratory by 60%"
+      "1": "Reduces the refinement time of Helm Wares at the Laboratory by 20%",
+      "2": "Reduces the refinement time of Helm Wares at the Laboratory by 40%",
+      "3": "Reduces the refinement time of Helm Wares at the Laboratory by 60%"
     }
   },
   "masterApothecaries": {
@@ -53,47 +53,49 @@
   "improvedDistilleryEquipment": {
     "name": "Improved Distillery Equipment",
     "effects": {
-      "general": "Reduces the refinement time of Helm Wares at the Distillery by 60%"
+      "1": "Reduces the refinement time of Helm Wares at the Distillery by 20%",
+      "2": "Reduces the refinement time of Helm Wares at the Distillery by 40%",
+      "3": "Reduces the refinement time of Helm Wares at the Distillery by 60%"
     }
   },
   "masterDistillers": {
     "name": "蒸餾大師",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Adds a 30% chance to produce an aditional item whenrefining Helm Wares in the Dillry"
+      "1": "Adds a 10% chance to produce an additional item when refining Helm Wares at the Distillery",
+      "2": "Adds a 20% chance to produce an additional item when refining Helm Wares at the Distillery",
+      "3": "Adds a 30% chance to produce an additional item when refining Helm Wares at the Distillery"
     }
   },
   "sainte-annesFavor": {
     "name": "Sainte-anne's Favor",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Improves standing in Telok Penjarah. Adds Legendary Helm Wares to rewards at the Job Board."
+      "1": "Improves standing in Sainte-Anne. Adds Helm Raw Materials to rewards at the Job Board.",
+      "2": "Improves standing in Sainte-Anne. Adds Rare Helm Wares to rewards at the Job Board.",
+      "3": "Improves standing in Sainte-Anne. Adds Legendary Helm Wares to rewards at the Job Board."
     }
   },
   "rogueScavenger": {
     "name": "海寇搜刮者",
     "effects": {
-      "1": "1",
-      "2": "2",
+      "1": "Adds a 25% chance to scavenge Helm Materials from the rogue merchant when completing new Rogue Hunts",
+      "2": "Adds a 50% chance to scavenge Helm Materials from the rogue merchant when completing new Rogue Hunts",
       "3": "Adds a 75% chance to scavenge Helm Materials from the rogue merchant when completing new Rogue Hunts"
     }
   },
   "primeTargets": {
     "name": "高價值目標",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Alows Rogue Hunt Opruities to target more valuableconrvoys carying 50% more Raw He Materials"
+      "1": "Allows Rogue Hunt opportunities to target more valuable convoys carrying 20% more Raw Helm Materials",
+      "2": "Allows Rogue Hunt opportunities to target more valuable convoys carrying 35% more Raw Helm Materials",
+      "3": "Allows Rogue Hunt opportunities to target more valuable convoys carrying 50% more Raw Helm Materials"
     }
   },
   "bulkOffers": {
     "name": "大批供貨",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Ihcreases the amount of materials ofed in Supply Deals by 50%"
+      "1": "Increases the amount of materials offered in Supply Deals by 20%",
+      "2": "Increases the amount of materials offered in Supply Deals by 35%",
+      "3": "Increases the amount of materials offered in Supply Deals by 50%"
     }
   },
   "ruthlessDeals": {
@@ -180,8 +182,8 @@
   "advancedGinProcessing": {
     "name": "Advanced Gin Processing",
     "effects": {
-      "1": "increases Gin's profit rate by 6%",
-      "2": "2"
+      "1": "Increases Gin's profit rate by 6%",
+      "2": "Increases Gin's profit rate by 12%"
     }
   },
   "improvedEquipment": {
@@ -281,9 +283,9 @@
   "savvyTraders": {
     "name": "精明商人",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Ihcreases the profit bonus for established Trade Routes by 6%"
+      "1": "Increases the profit bonus for established Trade Routes by 2%",
+      "2": "Increases the profit bonus for established Trade Routes by 4%",
+      "3": "Increases the profit bonus for established Trade Routes by 6%"
     }
   },
   "efficientShipping": {
