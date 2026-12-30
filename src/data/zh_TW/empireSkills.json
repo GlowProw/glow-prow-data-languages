@@ -3,11 +3,11 @@
     "name": "玩家"
   },
   "improvedLaboratoryEquipment": {
-    "name": "Improved Laboratory Equipment",
+    "name": "已改良實驗室裝備",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Distites the refinement time of Helm Wares at the Laboratory by 60%"
+      "1": "在實驗室精煉赫爾姆貨物所需時間縮短20%",
+      "2": "在實驗室精煉赫爾姆貨物所需時間縮短40%",
+      "3": "在實驗室精煉赫爾姆貨物所需時間縮短60%"
     }
   },
   "masterApothecaries": {
@@ -19,7 +19,7 @@
     }
   },
   "telokPenjarahsFavor": {
-    "name": "Telok Penjarah's Favor",
+    "name": "落草灣的青睞",
     "effects": {
       "1": "Improves standing in Telok Penjarah. Adds Helm Raw Materials to rewards at the Job Board.",
       "2": "Improves standing in Telok Penjarah. Adds Rare Helm Wares to rewards at the Job Board.",
@@ -51,49 +51,51 @@
     }
   },
   "improvedDistilleryEquipment": {
-    "name": "Improved Distillery Equipment",
+    "name": "改良型蒸餾廠設備",
     "effects": {
-      "general": "Reduces the refinement time of Helm Wares at the Distillery by 60%"
+      "1": "在蒸餾廠精煉赫爾姆貨物所需時間縮短20%",
+      "2": "在蒸餾廠精煉赫爾姆貨物所需時間縮短40%",
+      "3": "在蒸餾廠精煉赫爾姆貨物所需時間縮短60%"
     }
   },
   "masterDistillers": {
     "name": "蒸餾大師",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Adds a 30% chance to produce an aditional item whenrefining Helm Wares in the Dillry"
+      "1": "在蒸餾廠精煉赫爾姆貨物時，有10%機率獲得額外物品",
+      "2": "在蒸餾廠精煉赫爾姆貨物時，有20%機率獲得額外物品",
+      "3": "在蒸餾廠精煉赫爾姆貨物時，有30%機率獲得額外物品"
     }
   },
   "sainte-annesFavor": {
-    "name": "Sainte-anne's Favor",
+    "name": "聖安妮之眷顧",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Improves standing in Telok Penjarah. Adds Legendary Helm Wares to rewards at the Job Board."
+      "1": "提升你在聖安妮的地位，使任務板提供的獎勵包含「掌舵者」原材料。",
+      "2": "提升你在聖安妮的地位，使任務板提供的獎勵包含稀有「掌舵者」貨物。",
+      "3": "提升你在聖安妮的地位，使任務板提供的獎勵包含傳奇「掌舵者」貨物。"
     }
   },
   "rogueScavenger": {
     "name": "海寇搜刮者",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Adds a 75% chance to scavenge Helm Materials from the rogue merchant when completing new Rogue Hunts"
+      "1": "完成新的惡徒追獵時，有25%機率從惡徒商人處搜刮到赫爾姆材料",
+      "2": "完成新的惡徒追獵時，有50%機率從惡徒商人處搜刮到赫爾姆材料",
+      "3": "完成新的惡徒追獵時，有75%機率從惡徒商人處搜刮到赫爾姆材料"
     }
   },
   "primeTargets": {
     "name": "高價值目標",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Alows Rogue Hunt Opruities to target more valuableconrvoys carying 50% more Raw He Materials"
+      "1": "讓惡徒追獵機會能鎖定更有價值的船隊，其攜帶的赫爾姆原材料增加20%",
+      "2": "讓惡徒追獵機會能鎖定更有價值的船隊，其攜帶的赫爾姆原材料增加35%",
+      "3": "讓惡徒追獵機會能鎖定更有價值的船隊，其攜帶的赫爾姆原材料增加50%"
     }
   },
   "bulkOffers": {
     "name": "大批供貨",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Ihcreases the amount of materials ofed in Supply Deals by 50%"
+      "1": "供應協議中提供的材料數量增加20%",
+      "2": "供應協議中提供的材料數量增加35%",
+      "3": "供應協議中提供的材料數量增加50%"
     }
   },
   "ruthlessDeals": {
@@ -118,7 +120,7 @@
     }
   },
   "advancedImperialJadeProcessing": {
-    "name": "Advanced Imperial Jade Processing",
+    "name": "高級帝王翡翠加工",
     "effects": {
       "1": "Increases Imperial Jade's profit rate by 6%",
       "2": "Increases Imperial Jade's profit rate by 12%"
@@ -131,7 +133,7 @@
     }
   },
   "advancedSnuffProcessing": {
-    "name": "Advanced Snuff Processing",
+    "name": "高級鼻煙加工",
     "effects": {
       "1": "increases Snuff's profit rate by 6%",
       "2": "increases Snuff's profit rate by 12%"
@@ -166,7 +168,7 @@
     }
   },
   "compagnieRoyaleDominance": {
-    "name": "Compagnie Royale Dominance",
+    "name": "皇家公司主導",
     "effects": {
       "general": "Each owned {faction} manufactory increases the production rate of materials at their manufactories by\n0.6%"
     }
@@ -178,10 +180,10 @@
     }
   },
   "advancedGinProcessing": {
-    "name": "Advanced Gin Processing",
+    "name": "高級金酒加工",
     "effects": {
-      "1": "increases Gin's profit rate by 6%",
-      "2": "2"
+      "1": "金酒利潤率提高6%",
+      "2": "金酒利潤率提高12%"
     }
   },
   "improvedEquipment": {
@@ -197,7 +199,7 @@
     }
   },
   "goldSkullGinProduction": {
-    "name": "Gold Skull Gin Production",
+    "name": "金骷髏金酒生產",
     "effects": {
       "general": "Unlocks production of Gold Skul Gin from the refinement of White Shu Gin at the Distlry and from resource setbements. \n\tThe Manufactory must be able to produce Gold Skull Gin."
     }
@@ -209,7 +211,7 @@
     }
   },
   "goldSkullRumProduction": {
-    "name": "Gold Skull Rum Production",
+    "name": "金骷髏朗姆酒生產",
     "effects": {
       "general": "Unlocks production of Gold Skull Rum from the refinement of White Skull Rum at the Distillery and from resource\nsettlements.\nThe Manufactory must be able to produce Gold Skull Rum."
     }
@@ -221,7 +223,7 @@
     }
   },
   "advancedRumProcessing": {
-    "name": "Advanced Rum Processing",
+    "name": "高級朗姆酒加工",
     "effects": {
       "general": "Increases Rum's profit rate by 6%"
     }
@@ -233,13 +235,13 @@
     }
   },
   "clanOfFaraDominance": {
-    "name": "Clan Of Fara Dominance",
+    "name": "法拉氏族支配",
     "effects": {
       "general": "Each owned Clan of Fara manufactory increases the\nproduction rate of materials at their manufactories by 15%"
     }
   },
   "carvedImperialJadeProduction": {
-    "name": "Carved Imperial Jade Production",
+    "name": "雕琢帝王翡翠生產",
     "effects": {
       "general": "Unlocks production of Carved lmperial Jade from the refinement of Imperial Jade at the Laboratory and from resource settlements.\n\tThe Manufactory must be able to produce Carved lmperial JIade"
     }
@@ -253,7 +255,7 @@
     }
   },
   "seaPeopleDominance": {
-    "name": "Sea People Dominance",
+    "name": "海民主導",
     "effects": {
       "general": "Each owned Sea People manufactory increases the production rate of materials at their manufactories by 1.5%"
     }
@@ -281,9 +283,9 @@
   "savvyTraders": {
     "name": "精明商人",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "Ihcreases the profit bonus for established Trade Routes by 6%"
+      "1": "已建立貿易路線的利潤加成提高2%",
+      "2": "已建立貿易路線的利潤加成提高4%",
+      "3": "已建立貿易路線的利潤加成提高6%"
     }
   },
   "efficientShipping": {
@@ -301,38 +303,38 @@
     }
   },
   "dominionOfRempahDominance": {
-    "name": "Dominion Of Rempah Dominance",
+    "name": "任帕自治領主導",
     "effects": {
       "general": "Each owned Dominion of {faction} manufactory increases the production rate of materials at their manufactories by 0.6%"
     }
   },
   "advancedHeavenSmokeProcessing": {
-    "name": "Advanced Heaven Smoke Processing",
+    "name": "高級天堂煙加工",
     "effects": {
       "1": "Increases Heaven Smoke's profit rate by 6%",
       "2": "Increases Heaven Smoke's profit rate by 12%"
     }
   },
   "blackFlowerHeavenSmokeProduction": {
-    "name": "Black Flower Heaven Smoke Production",
+    "name": "黑花天堂煙生產",
     "effects": {
       "general": "Unlocks production of Black Fower Heaven Smake from the refinement of Blue Rower Heaven Smoke at the Laboratory and from resource setlements\n\tThe Manufactory must be able to produce Black Flower Heaven Smake."
     }
   },
   "dutchMerchantCompanyDominance": {
-    "name": "Dutch Merchant Company Dominance",
+    "name": "荷蘭商業公司主導",
     "effects": {
       "general": "Each owned Dutch Merchant Company manufactory\nincreases the production rate of materials at their manufactories by 0.6%"
     }
   },
   "silverSnuffProduction": {
-    "name": "Silver Snuff Production",
+    "name": "銀鼻煙生產",
     "effects": {
       "general": "Unlocks production of Siver Snuff from the refinement of Black Snuff at the Laboratory and from resurce settlements.\n\tThe Manufactory must be able t切produce Siver Shuf."
     }
   },
   "confederationOfUngwanaDominance": {
-    "name": "Confederation Of Ungwana Dominance",
+    "name": "烏瓜納聯邦主導",
     "effects": {
       "general": "Each owned Confederation of Ungwana manufactory\nincreases the production rate of materials at their manufactories by 0.6%"
     }
