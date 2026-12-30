@@ -5,9 +5,9 @@
   "improvedLaboratoryEquipment": {
     "name": "已改良实验室装备",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "在实验室精炼赫尔姆货物所需时间缩短60%"
+      "1": "Reduces the refinement time of Helm Wares at the Laboratory by 20%",
+      "2": "Reduces the refinement time of Helm Wares at the Laboratory by 40%",
+      "3": "Reduces the refinement time of Helm Wares at the Laboratory by 60%"
     }
   },
   "masterApothecaries": {
@@ -53,47 +53,49 @@
   "improvedDistilleryEquipment": {
     "name": "改良型蒸馏厂设备",
     "effects": {
-      "general": "在蒸馏厂精炼赫尔姆货物所需时间缩短60%"
+      "1": "Reduces the refinement time of Helm Wares at the Distillery by 20%",
+      "2": "Reduces the refinement time of Helm Wares at the Distillery by 40%",
+      "3": "Reduces the refinement time of Helm Wares at the Distillery by 60%"
     }
   },
   "masterDistillers": {
     "name": "酿酒大师",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "在蒸馏厂精炼赫尔姆货物时，有30%几率获得额外物品"
+      "1": "Adds a 10% chance to produce an additional item when refining Helm Wares at the Distillery",
+      "2": "Adds a 20% chance to produce an additional item when refining Helm Wares at the Distillery",
+      "3": "Adds a 30% chance to produce an additional item when refining Helm Wares at the Distillery"
     }
   },
   "sainte-annesFavor": {
     "name": "圣安妮之眷顾",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "提升在圣安妮的声望，在布告板任务奖励中添加传奇赫尔姆货物"
+      "1": "Improves standing in Sainte-Anne. Adds Helm Raw Materials to rewards at the Job Board.",
+      "2": "Improves standing in Sainte-Anne. Adds Rare Helm Wares to rewards at the Job Board.",
+      "3": "Improves standing in Sainte-Anne. Adds Legendary Helm Wares to rewards at the Job Board."
     }
   },
   "rogueScavenger": {
     "name": "海贼拾荒者",
     "effects": {
-      "1": "1",
-      "2": "2",
+      "1": "Adds a 25% chance to scavenge Helm Materials from the rogue merchant when completing new Rogue Hunts",
+      "2": "Adds a 50% chance to scavenge Helm Materials from the rogue merchant when completing new Rogue Hunts",
       "3": "完成新的恶徒追猎时，有75%几率从恶徒商人处搜刮到赫尔姆材料"
     }
   },
   "primeTargets": {
     "name": "优先目标",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "允许恶徒追猎机会锁定更有价值的船队，其携带的赫尔姆原材料增加50%"
+      "1": "Allows Rogue Hunt opportunities to target more valuable convoys carrying 20% more Raw Helm Materials",
+      "2": "Allows Rogue Hunt opportunities to target more valuable convoys carrying 35% more Raw Helm Materials",
+      "3": "Allows Rogue Hunt opportunities to target more valuable convoys carrying 50% more Raw Helm Materials"
     }
   },
   "bulkOffers": {
     "name": "大宗报价",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "供应协议中提供的材料数量增加50%"
+      "1": "Increases the amount of materials offered in Supply Deals by 20%",
+      "2": "Increases the amount of materials offered in Supply Deals by 35%",
+      "3": "Increases the amount of materials offered in Supply Deals by 50%"
     }
   },
   "ruthlessDeals": {
@@ -180,8 +182,8 @@
   "advancedGinProcessing": {
     "name": "高级金酒加工",
     "effects": {
-      "1": "金酒利润率提高6%",
-      "2": "2"
+      "1": "Increases Gin's profit rate by 6%",
+      "2": "Increases Gin's profit rate by 12%"
     }
   },
   "improvedEquipment": {
@@ -281,9 +283,9 @@
   "savvyTraders": {
     "name": "精明商人",
     "effects": {
-      "1": "1",
-      "2": "2",
-      "3": "已建立贸易路线的利润加成提高6%"
+      "1": "Increases the profit bonus for established Trade Routes by 2%",
+      "2": "Increases the profit bonus for established Trade Routes by 4%",
+      "3": "Increases the profit bonus for established Trade Routes by 6%"
     }
   },
   "efficientShipping": {
