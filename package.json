@@ -1,6 +1,6 @@
 {
   "name": "glow-prow-data-languages",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "src/index.ts",
   "files": [
     "dist",
